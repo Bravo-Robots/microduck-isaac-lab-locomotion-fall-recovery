@@ -1,0 +1,74 @@
+[
+  {
+    "epoch": 0,
+    "transitions": 43837,
+    "reward": 0.3851369023323059,
+    "return_mean": 7.458554267883301
+  },
+  {
+    "epoch": 1,
+    "transitions": 41370,
+    "reward": 0.3633524477481842,
+    "return_mean": 12.802138328552246
+  },
+  {
+    "epoch": 2,
+    "transitions": 40074,
+    "reward": 0.3632325232028961,
+    "return_mean": 16.594572067260742
+  },
+  {
+    "epoch": 3,
+    "transitions": 40370,
+    "reward": 0.34694117307662964,
+    "return_mean": 19.330120086669922
+  },
+  {
+    "epoch": 4,
+    "transitions": 41360,
+    "reward": 0.315621554851532,
+    "return_mean": 21.212413787841797
+  },
+  {
+    "epoch": 5,
+    "transitions": 45084,
+    "reward": 0.39964571595191956,
+    "return_mean": 24.616106033325195
+  },
+  {
+    "epoch": 6,
+    "transitions": 45155,
+    "reward": 0.3999146819114685,
+    "return_mean": 27.073923110961914
+  },
+  {
+    "epoch": 7,
+    "transitions": 41278,
+    "reward": 0.35786980390548706,
+    "return_mean": 27.46742057800293
+  },
+  {
+    "epoch": 8,
+    "transitions": 37140,
+    "reward": 0.3206498920917511,
+    "return_mean": 27.162565231323242
+  },
+  {
+    "epoch": 9,
+    "transitions": 42128,
+    "reward": 0.33576416969299316,
+    "return_mean": 28.07935905456543
+  },
+  {
+    "epoch": 10,
+    "transitions": 42124,
+    "reward": 0.3715905249118805,
+    "return_mean": 29.626506805419922
+  },
+  {
+    "epoch": 11,
+    "transitions": 41655,
+    "reward": 0.39018768072128296,
+    "return_mean": 30.45246124267578
+  }
+]

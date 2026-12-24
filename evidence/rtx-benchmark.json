@@ -1,0 +1,50 @@
+[
+  {
+    "status": "goal",
+    "seconds": 18.74,
+    "contacts": 0,
+    "min_center_m": 0.39090888877629737,
+    "wall_s": 10.611871883999811,
+    "mirror": 1,
+    "second": 11.7,
+    "plans": 94,
+    "observations": 50,
+    "p95_cm": 0.4
+  },
+  {
+    "status": "goal",
+    "seconds": 20.28,
+    "contacts": 0,
+    "min_center_m": 0.4398514230115642,
+    "wall_s": 12.319402541999807,
+    "mirror": -1,
+    "second": 11.7,
+    "plans": 102,
+    "observations": 75,
+    "p95_cm": 0.4
+  },
+  {
+    "status": "timeout",
+    "seconds": 29.98,
+    "contacts": 0,
+    "min_center_m": 0.33591653245208225,
+    "wall_s": 18.516274640999654,
+    "mirror": 1,
+    "second": 14.0,
+    "plans": 150,
+    "observations": 49,
+    "p95_cm": 0.4
+  },
+  {
+    "status": "goal",
+    "seconds": 20.84,
+    "contacts": 0,
+    "min_center_m": 0.41695739687070593,
+    "wall_s": 10.085270327000217,
+    "mirror": -1,
+    "second": 14.0,
+    "plans": 105,
+    "observations": 77,
+    "p95_cm": 0.4
+  }
+]

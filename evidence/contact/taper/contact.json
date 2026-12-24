@@ -1,0 +1,232 @@
+{
+  "weights": [
+    0.5746965408325195,
+    0.0830727219581604,
+    0.029997581616044044,
+    0.11425434798002243,
+    -0.08834238350391388,
+    0.06677407026290894,
+    0.026735350489616394,
+    0.011346060782670975,
+    -0.5551962852478027,
+    0.12532204389572144,
+    0.01103920117020607,
+    0.06562066823244095,
+    5.024648666381836,
+    18.05293083190918,
+    1.010782241821289,
+    0.07218698412179947,
+    0.5,
+    -0.015
+  ],
+  "history": [
+    {
+      "epoch": 0,
+      "stable": 42,
+      "passed": 0,
+      "best": 59.41423852920532,
+      "top": {
+        "spawn": 2,
+        "grade": -15.0,
+        "down": true,
+        "max_stable_s": 3.44,
+        "stable": true,
+        "passed": false,
+        "peak_force_n": [
+          32.294830322265625,
+          22.316404342651367
+        ],
+        "start_s": 0.74,
+        "forward_m": 0.04861299693584442,
+        "alternations": 6,
+        "loaded_slip_m_s": 0.023657912388443947,
+        "peak_gap_mm": [
+          10.709848403930664,
+          4.698619365692139
+        ]
+      }
+    },
+    {
+      "epoch": 1,
+      "stable": 46,
+      "passed": 3,
+      "best": 172.22,
+      "top": {
+        "spawn": 2,
+        "grade": -15.0,
+        "down": true,
+        "max_stable_s": 3.46,
+        "stable": true,
+        "passed": true,
+        "peak_force_n": [
+          32.35799026489258,
+          24.847612380981445
+        ],
+        "start_s": 0.72,
+        "forward_m": 0.08415823429822922,
+        "alternations": 4,
+        "loaded_slip_m_s": 0.025120124220848083,
+        "peak_gap_mm": [
+          5.722679138183594,
+          3.486290454864502
+        ]
+      }
+    },
+    {
+      "epoch": 2,
+      "stable": 24,
+      "passed": 1,
+      "best": 172.22,
+      "top": {
+        "spawn": 2,
+        "grade": -15.0,
+        "down": true,
+        "max_stable_s": 3.46,
+        "stable": true,
+        "passed": true,
+        "peak_force_n": [
+          15.009808540344238,
+          21.2130126953125
+        ],
+        "start_s": 0.72,
+        "forward_m": 0.07038116455078125,
+        "alternations": 5,
+        "loaded_slip_m_s": 0.028333529829978943,
+        "peak_gap_mm": [
+          5.765281677246094,
+          2.626664876937866
+        ]
+      }
+    },
+    {
+      "epoch": 3,
+      "stable": 24,
+      "passed": 2,
+      "best": 172.22,
+      "top": {
+        "spawn": 2,
+        "grade": -15.0,
+        "down": true,
+        "max_stable_s": 3.48,
+        "stable": true,
+        "passed": true,
+        "peak_force_n": [
+          30.807069778442383,
+          12.76155948638916
+        ],
+        "start_s": 0.7,
+        "forward_m": 0.07378387451171875,
+        "alternations": 13,
+        "loaded_slip_m_s": 0.025367403402924538,
+        "peak_gap_mm": [
+          6.117448329925537,
+          3.5959556102752686
+        ]
+      }
+    },
+    {
+      "epoch": 4,
+      "stable": 16,
+      "passed": 3,
+      "best": 172.22,
+      "top": {
+        "spawn": 2,
+        "grade": -15.0,
+        "down": true,
+        "max_stable_s": 3.46,
+        "stable": true,
+        "passed": true,
+        "peak_force_n": [
+          32.342926025390625,
+          24.927345275878906
+        ],
+        "start_s": 0.72,
+        "forward_m": 0.08040237426757812,
+        "alternations": 8,
+        "loaded_slip_m_s": 0.02386634424328804,
+        "peak_gap_mm": [
+          6.409920692443848,
+          3.535069465637207
+        ]
+      }
+    },
+    {
+      "epoch": 5,
+      "stable": 15,
+      "passed": 4,
+      "best": 172.22,
+      "top": {
+        "spawn": 2,
+        "grade": -15.0,
+        "down": true,
+        "max_stable_s": 3.46,
+        "stable": true,
+        "passed": true,
+        "peak_force_n": [
+          32.30717468261719,
+          25.51186180114746
+        ],
+        "start_s": 0.72,
+        "forward_m": 0.08382415771484375,
+        "alternations": 7,
+        "loaded_slip_m_s": 0.023634715005755424,
+        "peak_gap_mm": [
+          6.763421058654785,
+          3.4725518226623535
+        ]
+      }
+    },
+    {
+      "epoch": 6,
+      "stable": 15,
+      "passed": 1,
+      "best": 172.22,
+      "top": {
+        "spawn": 2,
+        "grade": -15.0,
+        "down": true,
+        "max_stable_s": 3.46,
+        "stable": true,
+        "passed": true,
+        "peak_force_n": [
+          32.26449203491211,
+          17.9742374420166
+        ],
+        "start_s": 0.72,
+        "forward_m": 0.06570243835449219,
+        "alternations": 10,
+        "loaded_slip_m_s": 0.02121034264564514,
+        "peak_gap_mm": [
+          10.19324016571045,
+          3.5284533500671387
+        ]
+      }
+    },
+    {
+      "epoch": 7,
+      "stable": 17,
+      "passed": 4,
+      "best": 172.22,
+      "top": {
+        "spawn": 2,
+        "grade": -15.0,
+        "down": true,
+        "max_stable_s": 3.46,
+        "stable": true,
+        "passed": true,
+        "peak_force_n": [
+          29.773584365844727,
+          20.82933235168457
+        ],
+        "start_s": 0.72,
+        "forward_m": 0.09898757934570312,
+        "alternations": 7,
+        "loaded_slip_m_s": 0.02336985431611538,
+        "peak_gap_mm": [
+          5.620602607727051,
+          3.734506607055664
+        ]
+      }
+    }
+  ]
+}

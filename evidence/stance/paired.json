@@ -1,0 +1,30 @@
+{
+  "1/+15": {
+    "total": 256,
+    "both_fail": 253,
+    "gained": 3,
+    "lost": 0,
+    "both_pass": 0
+  },
+  "1/-15": {
+    "total": 256,
+    "both_fail": 256,
+    "gained": 0,
+    "lost": 0,
+    "both_pass": 0
+  },
+  "2/+15": {
+    "total": 256,
+    "both_fail": 256,
+    "gained": 0,
+    "lost": 0,
+    "both_pass": 0
+  },
+  "2/-15": {
+    "total": 256,
+    "both_fail": 253,
+    "gained": 1,
+    "lost": 1,
+    "both_pass": 1
+  }
+}

@@ -1,0 +1,4690 @@
+{
+  "summary": {
+    "lateral": {
+      "total": 384,
+      "stable": 8,
+      "passed": 0,
+      "mean_best_s": 0.27140625
+    },
+    "standing": {
+      "total": 0,
+      "stable": 0,
+      "passed": 0,
+      "mean_best_s": null
+    }
+  },
+  "episodes": [
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        54.94377899169922,
+        43.78959274291992
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        26.306961059570312,
+        27.734785079956055
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        23.555683135986328,
+        94.3943099975586
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        35.97821044921875,
+        76.65719604492188
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.12207794189453,
+        42.86201858520508
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        30.688579559326172,
+        35.23759460449219
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.42,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        40.71491241455078,
+        22.284618377685547
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        53.71783447265625,
+        27.053096771240234
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.04,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.523231506347656,
+        32.964820861816406
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.24,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        33.0958251953125,
+        27.981653213500977
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        35.09078598022461,
+        66.56565856933594
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        33.43899917602539,
+        12.668464660644531
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        56.4564323425293,
+        16.558244705200195
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.367544174194336,
+        32.79417037963867
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.82,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        47.860206604003906,
+        79.95280456542969
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.112024307250977,
+        72.16564178466797
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        43.86833572387695,
+        39.52491760253906
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.24,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.2347412109375,
+        32.232025146484375
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        13.69536304473877,
+        13.447773933410645
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        57.27581024169922,
+        38.09040451049805
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.970407485961914,
+        41.423221588134766
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.34,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        36.28744888305664,
+        37.86253356933594
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.26,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        28.62499237060547,
+        26.947490692138672
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        20.803091049194336,
+        46.04083251953125
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.26,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        27.78986930847168,
+        33.82506561279297
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 1.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.0187931060791,
+        43.577613830566406
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.003374099731445,
+        26.7703800201416
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.26,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        48.47459030151367,
+        70.2010498046875
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.934837341308594,
+        37.31412124633789
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.64362144470215,
+        15.159797668457031
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.04,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        49.60888671875,
+        41.56204605102539
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        26.13172721862793,
+        91.67640686035156
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        51.320404052734375,
+        15.189659118652344
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 1.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        27.088741302490234,
+        32.84183120727539
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        53.6056022644043,
+        15.066067695617676
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        23.413314819335938,
+        86.3800048828125
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.26,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        85.81781005859375,
+        65.47843170166016
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.11642074584961,
+        16.44310760498047
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        16.565654754638672,
+        34.98163604736328
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        30.683584213256836,
+        31.38370132446289
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        41.254722595214844,
+        30.130172729492188
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        65.6920166015625,
+        21.698213577270508
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        41.607818603515625,
+        22.74742889404297
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        67.90579986572266,
+        18.07320213317871
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        30.179691314697266,
+        19.464553833007812
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        37.72430419921875,
+        16.26215934753418
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        52.79165267944336,
+        47.66183853149414
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.92754364013672,
+        43.38768768310547
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        17.98530387878418,
+        14.9580717086792
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.46,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        28.253664016723633,
+        17.356416702270508
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        19.545597076416016,
+        32.34029006958008
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.798973083496094,
+        71.36690521240234
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        37.85411834716797,
+        68.93282318115234
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        14.208967208862305,
+        91.43167114257812
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        42.59036636352539,
+        36.02954864501953
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.368024826049805,
+        47.003990173339844
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 2.5,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        30.446308135986328,
+        26.40851593017578
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        56.31809616088867,
+        79.19621276855469
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.011882781982422,
+        27.22018814086914
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        33.723445892333984,
+        71.2602767944336
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        17.45174789428711,
+        20.96174430847168
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        46.88145065307617,
+        18.77472686767578
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        80.6241683959961,
+        31.862489700317383
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        30.336545944213867,
+        24.864994049072266
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 3.76,
+      "stable": true,
+      "passed": false,
+      "peak_force_n": [
+        19.371423721313477,
+        24.802560806274414
+      ],
+      "start_s": 0.74,
+      "forward_m": 0.047975167632102966,
+      "alternations": 6,
+      "loaded_slip_m_s": 0.029492735862731934,
+      "peak_gap_mm": [
+        4.44929313659668,
+        12.104839324951172
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        13.599143028259277,
+        16.747339248657227
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        29.924135208129883,
+        35.9073371887207
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.24,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        28.086284637451172,
+        76.40302276611328
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.32,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        37.27135467529297,
+        28.289249420166016
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 3.2,
+      "stable": true,
+      "passed": false,
+      "peak_force_n": [
+        28.15468406677246,
+        35.51755905151367
+      ],
+      "start_s": 0.7,
+      "forward_m": 0.057147979736328125,
+      "alternations": 8,
+      "loaded_slip_m_s": 0.030210163444280624,
+      "peak_gap_mm": [
+        3.6921427249908447,
+        10.789994239807129
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.44,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        34.47364044189453,
+        59.74164962768555
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        35.78316879272461,
+        33.057064056396484
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        15.615589141845703,
+        78.99694061279297
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.38,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        40.10593795776367,
+        44.71842956542969
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        40.21090316772461,
+        22.023271560668945
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        14.390077590942383,
+        31.448232650756836
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.32,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.935138702392578,
+        33.11664581298828
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.78,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        73.6639175415039,
+        31.833280563354492
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        12.826183319091797,
+        29.37720489501953
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        27.805112838745117,
+        52.53219985961914
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.46,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        49.9307746887207,
+        24.86427879333496
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.24,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        49.161949157714844,
+        16.17238998413086
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        35.83061218261719,
+        39.93706512451172
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.24,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.805957794189453,
+        78.1261215209961
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        53.23072814941406,
+        58.015132904052734
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        17.05916404724121,
+        23.407238006591797
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        36.14762496948242,
+        22.642501831054688
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        37.91923904418945,
+        75.78343963623047
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        17.74220085144043,
+        33.0701789855957
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        23.566116333007812,
+        55.76014709472656
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.26,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.597412109375,
+        20.537830352783203
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.76,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        43.06927490234375,
+        32.63576126098633
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        39.44392013549805,
+        14.492158889770508
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        30.763742446899414,
+        31.439599990844727
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        29.222082138061523,
+        80.68772888183594
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        58.17852020263672,
+        23.050891876220703
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        47.72480010986328,
+        41.4953727722168
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        90.33744049072266,
+        27.51443099975586
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.04017639160156,
+        39.747894287109375
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.34,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        23.9671630859375,
+        81.55469512939453
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        45.34728240966797,
+        18.469585418701172
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        20.506385803222656,
+        14.043222427368164
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        60.84203338623047,
+        55.537635803222656
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        55.10765838623047,
+        77.28443145751953
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.26,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.63359069824219,
+        34.8962516784668
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        57.99988555908203,
+        39.84943389892578
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        39.7022705078125,
+        28.809795379638672
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        67.0651626586914,
+        43.794944763183594
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.2899169921875,
+        22.09160614013672
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.24,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        20.614377975463867,
+        49.1771125793457
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        85.03453063964844,
+        20.634464263916016
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.02,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        30.79704475402832,
+        83.25789642333984
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        30.12866973876953,
+        42.97279739379883
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.533077239990234,
+        50.079898834228516
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        15.691166877746582,
+        19.970251083374023
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.671838760375977,
+        29.28225326538086
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.71959114074707,
+        52.38215637207031
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.369632720947266,
+        43.11787414550781
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        35.61520004272461,
+        24.143442153930664
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        35.739891052246094,
+        29.931716918945312
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        33.838348388671875,
+        67.06391143798828
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        73.37300872802734,
+        81.32591247558594
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.84,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.757017135620117,
+        31.87274169921875
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.82,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.727699279785156,
+        42.753173828125
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.963623046875,
+        28.66868782043457
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        23.93658447265625,
+        13.429759979248047
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        34.44579315185547,
+        85.00424194335938
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.830398559570312,
+        13.133906364440918
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.38,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        39.2310676574707,
+        33.69390106201172
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.38,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        26.6290225982666,
+        42.26124572753906
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        60.8323860168457,
+        78.36264038085938
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        48.44557189941406,
+        24.888330459594727
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.36,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.936626434326172,
+        42.60881423950195
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.4,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        29.6912784576416,
+        73.73719787597656
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        58.19804763793945,
+        80.36607360839844
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        11.740717887878418,
+        16.93737030029297
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        37.23686981201172,
+        30.325414657592773
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        45.11005401611328,
+        27.814008712768555
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.4796028137207,
+        58.663780212402344
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        51.15238571166992,
+        55.33651351928711
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        33.10819625854492,
+        29.28223991394043
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.256305694580078,
+        72.43993377685547
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.339614868164062,
+        16.02972412109375
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        37.288597106933594,
+        32.790061950683594
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.28,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        45.086212158203125,
+        32.450439453125
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.26,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        62.348365783691406,
+        29.606231689453125
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        37.73960876464844,
+        75.35255432128906
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        43.30194091796875,
+        28.024715423583984
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        66.28279113769531,
+        43.182315826416016
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.24,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.510292053222656,
+        16.15762710571289
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.56,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        50.17777633666992,
+        26.97489356994629
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.26,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        57.15169143676758,
+        73.50553894042969
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        34.91886901855469,
+        39.67151641845703
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        66.73456573486328,
+        28.698936462402344
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        49.62818145751953,
+        19.33582305908203
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.8,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        41.604652404785156,
+        36.860538482666016
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        11.839699745178223,
+        8.470946311950684
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.69914627075195,
+        76.2503433227539
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        11.872251510620117,
+        63.908935546875
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        27.59112548828125,
+        19.920259475708008
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        47.72967529296875,
+        80.11062622070312
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        48.9258918762207,
+        30.34608268737793
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        19.49876594543457,
+        19.345325469970703
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        52.12302780151367,
+        15.380903244018555
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        27.945098876953125,
+        37.32173156738281
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.950908660888672,
+        35.87635040283203
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        62.207374572753906,
+        86.19496154785156
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        64.6330337524414,
+        40.49464416503906
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        37.89319610595703,
+        41.42021179199219
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        17.539947509765625,
+        36.242923736572266
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        89.1828384399414,
+        32.88898468017578
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        44.149810791015625,
+        35.829532623291016
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.38,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        34.96460723876953,
+        47.09404373168945
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        55.14436721801758,
+        46.06985855102539
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.493396759033203,
+        31.387331008911133
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.24,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        36.729366302490234,
+        75.55735778808594
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.32,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.108783721923828,
+        32.66962814331055
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        29.002355575561523,
+        23.328561782836914
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.04,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        41.19599151611328,
+        17.23481559753418
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        58.42686462402344,
+        35.00801467895508
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.32,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        44.656944274902344,
+        22.995182037353516
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.493892669677734,
+        30.444128036499023
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.726768493652344,
+        32.56817626953125
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        23.539113998413086,
+        57.45975875854492
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.58,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        72.7406234741211,
+        74.25160217285156
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.4,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        43.036624908447266,
+        65.13997650146484
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        42.25178146362305,
+        32.265995025634766
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        90.29670715332031,
+        33.259254455566406
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        19.650501251220703,
+        58.97347640991211
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.649763107299805,
+        31.573518753051758
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.70747947692871,
+        10.108226776123047
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        20.105728149414062,
+        32.65452575683594
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        23.487024307250977,
+        29.92340850830078
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.460052490234375,
+        12.35161304473877
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        46.090179443359375,
+        44.94380187988281
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.42,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        73.39813995361328,
+        23.531021118164062
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        26.85081672668457,
+        29.42621612548828
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        23.85755729675293,
+        86.81576538085938
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        20.719600677490234,
+        13.049575805664062
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        27.7868595123291,
+        38.30408477783203
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 4.2,
+      "stable": true,
+      "passed": false,
+      "peak_force_n": [
+        41.03654098510742,
+        37.5490837097168
+      ],
+      "start_s": 0.7,
+      "forward_m": 0.04473876953125,
+      "alternations": 6,
+      "loaded_slip_m_s": 0.026592206209897995,
+      "peak_gap_mm": [
+        5.110777854919434,
+        14.05953598022461
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.929126739501953,
+        63.03390121459961
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.04,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        48.147891998291016,
+        30.694210052490234
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.95766830444336,
+        31.046478271484375
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        96.28987121582031,
+        32.46366882324219
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.281728744506836,
+        41.079288482666016
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.28,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        36.61934280395508,
+        18.811424255371094
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        30.34311294555664,
+        25.904499053955078
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 1.66,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.214155197143555,
+        32.45176696777344
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        20.987163543701172,
+        79.54742431640625
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        84.58395385742188,
+        35.45315933227539
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        47.39580154418945,
+        13.344320297241211
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.04,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        61.64989471435547,
+        55.89397048950195
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        37.34340286254883,
+        40.330657958984375
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        17.739864349365234,
+        42.76152038574219
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        29.859954833984375,
+        46.58599853515625
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.909391403198242,
+        34.390159606933594
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 2.26,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        75.22941589355469,
+        32.34680938720703
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.383745193481445,
+        10.022828102111816
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        35.50252151489258,
+        48.12809753417969
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.99040985107422,
+        54.59919357299805
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        14.79372501373291,
+        35.40972137451172
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.0944881439209,
+        31.4160213470459
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.23727798461914,
+        36.41617965698242
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.34,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.705991744995117,
+        16.157426834106445
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        63.85325622558594,
+        16.235170364379883
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.818906784057617,
+        14.877335548400879
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.958986282348633,
+        84.95462799072266
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        44.76420593261719,
+        32.86000442504883
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        40.97607421875,
+        84.2127914428711
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.4,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        36.895469665527344,
+        23.82622528076172
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        29.71688461303711,
+        33.03190612792969
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        45.96613693237305,
+        37.78395462036133
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.34,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        19.285045623779297,
+        49.96480178833008
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        39.477787017822266,
+        40.665653228759766
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        27.784605026245117,
+        16.8089542388916
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        45.36442184448242,
+        18.869190216064453
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.768863677978516,
+        70.3484878540039
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.28,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        73.44255065917969,
+        62.902809143066406
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        37.25465393066406,
+        25.96432876586914
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        34.25630187988281,
+        32.23285675048828
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        47.836952209472656,
+        32.743408203125
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.94568634033203,
+        28.769681930541992
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        47.08127212524414,
+        21.703994750976562
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 3.58,
+      "stable": true,
+      "passed": false,
+      "peak_force_n": [
+        20.013805389404297,
+        27.30067253112793
+      ],
+      "start_s": 0.74,
+      "forward_m": 0.044620513916015625,
+      "alternations": 6,
+      "loaded_slip_m_s": 0.02487247623503208,
+      "peak_gap_mm": [
+        4.150457859039307,
+        15.331256866455078
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.209012985229492,
+        31.390443801879883
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        45.90768814086914,
+        25.82027816772461
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        26.476871490478516,
+        40.189361572265625
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 6.28,
+      "stable": true,
+      "passed": false,
+      "peak_force_n": [
+        14.181739807128906,
+        18.09217071533203
+      ],
+      "start_s": 0.7,
+      "forward_m": 0.029933929443359375,
+      "alternations": 2,
+      "loaded_slip_m_s": 0.02179831452667713,
+      "peak_gap_mm": [
+        2.9147789478302,
+        14.281492233276367
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.669578552246094,
+        77.336181640625
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        49.30785369873047,
+        28.92740249633789
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.77867889404297,
+        71.83316040039062
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        48.130638122558594,
+        59.49864959716797
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        39.922576904296875,
+        68.05829620361328
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        41.7965202331543,
+        88.67671203613281
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.13397979736328,
+        19.140504837036133
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.165828704833984,
+        35.19344711303711
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        48.249752044677734,
+        43.466304779052734
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        43.75778579711914,
+        13.005753517150879
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 2.28,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.400638580322266,
+        32.226173400878906
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        47.895240783691406,
+        33.1601448059082
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        48.898681640625,
+        23.67231559753418
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        44.296913146972656,
+        33.90694046020508
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.54,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.443910598754883,
+        42.278839111328125
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.224708557128906,
+        38.41557312011719
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        72.57733154296875,
+        39.38336181640625
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.9071044921875,
+        33.47434616088867
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.82317352294922,
+        55.689910888671875
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.54,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        40.999176025390625,
+        34.65324401855469
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.94476318359375,
+        14.509231567382812
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 2.32,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        17.708738327026367,
+        32.411991119384766
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.130245208740234,
+        33.12958908081055
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.6,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        36.60911560058594,
+        26.381874084472656
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.24,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        35.44715881347656,
+        15.660544395446777
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        52.554691314697266,
+        33.206260681152344
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 4.56,
+      "stable": true,
+      "passed": false,
+      "peak_force_n": [
+        21.9316349029541,
+        32.903770446777344
+      ],
+      "start_s": 0.7,
+      "forward_m": 0.03443336486816406,
+      "alternations": 6,
+      "loaded_slip_m_s": 0.026440361514687538,
+      "peak_gap_mm": [
+        4.524148941040039,
+        13.418156623840332
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.252643585205078,
+        38.96402359008789
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.02,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.206584930419922,
+        26.24140167236328
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.024456024169922,
+        17.594409942626953
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        45.83852767944336,
+        29.9865779876709
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        16.907861709594727,
+        44.256935119628906
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.377344131469727,
+        52.28776931762695
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        43.50580978393555,
+        47.49677276611328
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.469276428222656,
+        46.175636291503906
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        20.278093338012695,
+        42.44577407836914
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.26,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        29.95268440246582,
+        75.56939697265625
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.44,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        46.7383918762207,
+        27.19864845275879
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        33.04361343383789,
+        14.111586570739746
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.82,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        23.875288009643555,
+        46.42538070678711
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        53.76683044433594,
+        45.61194610595703
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 1.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        47.757568359375,
+        32.57130813598633
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        37.39201736450195,
+        93.01991271972656
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        27.111602783203125,
+        27.761220932006836
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.88,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        53.46628952026367,
+        79.88013458251953
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        63.914939880371094,
+        34.8506965637207
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.8,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        15.337508201599121,
+        64.50314331054688
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        12.705733299255371,
+        78.37460327148438
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        39.50518798828125,
+        27.709564208984375
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        42.049461364746094,
+        81.60684204101562
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        40.91215515136719,
+        33.49369812011719
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.026851654052734,
+        35.44371795654297
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 3.24,
+      "stable": true,
+      "passed": false,
+      "peak_force_n": [
+        20.686931610107422,
+        28.234935760498047
+      ],
+      "start_s": 0.74,
+      "forward_m": 0.0490570068359375,
+      "alternations": 6,
+      "loaded_slip_m_s": 0.022329777479171753,
+      "peak_gap_mm": [
+        5.135990619659424,
+        12.570552825927734
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        42.19406509399414,
+        69.87794494628906
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.54473114013672,
+        32.89624786376953
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.79640197753906,
+        48.785972595214844
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.32,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.710281372070312,
+        31.764904022216797
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.34,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        44.81399917602539,
+        77.47547912597656
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.62,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.624908447265625,
+        34.3374137878418
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        26.997976303100586,
+        34.268211364746094
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        82.63955688476562,
+        12.183924674987793
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.88,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.656246185302734,
+        31.953161239624023
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.240610122680664,
+        76.34965515136719
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.4,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        44.81760787963867,
+        16.283653259277344
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.74661636352539,
+        19.481975555419922
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        42.619178771972656,
+        25.036733627319336
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        41.29517364501953,
+        21.364126205444336
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        47.86331558227539,
+        24.201122283935547
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.54319953918457,
+        83.21435546875
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        29.086877822875977,
+        42.10712814331055
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.03003692626953,
+        23.10789680480957
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        47.96700668334961,
+        20.99263572692871
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        28.502399444580078,
+        40.58478927612305
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 1.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        83.67134094238281,
+        78.94564056396484
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        45.0814323425293,
+        32.069522857666016
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        30.82607650756836,
+        17.764108657836914
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        34.26078414916992,
+        44.281639099121094
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.56524658203125,
+        68.04915618896484
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        48.550453186035156,
+        22.05720329284668
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        16.82198143005371,
+        22.400705337524414
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        39.565589904785156,
+        77.38392639160156
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.68,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        29.980281829833984,
+        22.10735321044922
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.53333282470703,
+        13.343866348266602
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        52.440040588378906,
+        21.683147430419922
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.622074127197266,
+        40.319732666015625
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        51.34415817260742,
+        40.571502685546875
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.28,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        43.79106521606445,
+        18.087804794311523
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.28,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        51.166561126708984,
+        47.75326919555664
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.26,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        67.36097717285156,
+        32.481903076171875
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.32,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        23.329538345336914,
+        31.785594940185547
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        55.506141662597656,
+        23.375823974609375
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.28,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        35.24769592285156,
+        33.22748947143555
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        28.739059448242188,
+        35.95749282836914
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        41.82081985473633,
+        21.197067260742188
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 3.16,
+      "stable": true,
+      "passed": false,
+      "peak_force_n": [
+        29.879671096801758,
+        33.38592529296875
+      ],
+      "start_s": 3.18,
+      "forward_m": 0.039272308349609375,
+      "alternations": 7,
+      "loaded_slip_m_s": 0.05051741376519203,
+      "peak_gap_mm": [
+        3.5979747772216797,
+        14.206856727600098
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.722087860107422,
+        40.95479965209961
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.16,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.028858184814453,
+        81.40965270996094
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.84687423706055,
+        13.402494430541992
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.87127113342285,
+        39.57478713989258
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        45.024620056152344,
+        18.237974166870117
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        35.47509765625,
+        38.18765640258789
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        40.9089469909668,
+        47.55182647705078
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.02,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        39.49032974243164,
+        72.67868041992188
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        48.487640380859375,
+        16.471099853515625
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        29.997724533081055,
+        47.53456115722656
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.24,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        44.056243896484375,
+        19.7376766204834
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        48.51893997192383,
+        15.088866233825684
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        19.135150909423828,
+        15.108438491821289
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        24.040599822998047,
+        34.7299690246582
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        48.00031280517578,
+        13.48843765258789
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        16.7077693939209,
+        13.039892196655273
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        71.37567901611328,
+        33.79100036621094
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.14,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.61313819885254,
+        15.3317289352417
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.607383728027344,
+        48.199378967285156
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.1,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.45844078063965,
+        41.703556060791016
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        31.83180046081543,
+        31.84635353088379
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        30.77762222290039,
+        21.562255859375
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.18,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        18.72542953491211,
+        38.4758415222168
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        38.49277877807617,
+        50.25021743774414
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.22,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        14.79050350189209,
+        32.67941665649414
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.02,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        25.761581420898438,
+        35.85969543457031
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.2,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        56.21391677856445,
+        71.2632064819336
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.28,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        44.33133316040039,
+        15.308465003967285
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.3,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        17.85720443725586,
+        49.76569366455078
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        73.81908416748047,
+        13.04302978515625
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        52.985469818115234,
+        18.96963882446289
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        16.54544448852539,
+        27.551761627197266
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        22.20705223083496,
+        20.7750244140625
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.08,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        40.62272644042969,
+        59.58763122558594
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.45270538330078,
+        22.67291831970215
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.0,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        46.243709564208984,
+        30.689245223999023
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.12,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        21.463598251342773,
+        38.964454650878906
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.76,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        32.70283126831055,
+        36.118743896484375
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.06,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        43.815589904785156,
+        34.07311248779297
+      ]
+    },
+    {
+      "spawn": 1,
+      "grade": 15.000000953674316,
+      "down": true,
+      "max_stable_s": 0.02,
+      "stable": false,
+      "passed": false,
+      "peak_force_n": [
+        20.403993606567383,
+        47.76211929321289
+      ]
+    }
+  ]
+}

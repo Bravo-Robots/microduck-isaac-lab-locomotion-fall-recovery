@@ -1,0 +1,23 @@
+{
+  "status": "benchmark_end",
+  "seconds": 12.0,
+  "wall_s": 12.853697515998647,
+  "fps": 21.472420652226358,
+  "plans": 276,
+  "recoveries": 0,
+  "scenario": "objects",
+  "seed": "73",
+  "hz": null,
+  "free_base": true,
+  "measured_window_s": 12.047075991000384,
+  "changed_frames": 275,
+  "fresh_fps": 22.82711590807888,
+  "duplicate_rgb": 0,
+  "p95_frame_ms": 56.52621520002867,
+  "measured_rtf": 0.9960923305343512,
+  "falls": 1,
+  "rises": 1,
+  "onnx_calls": 113,
+  "median_floor_error_mm": 0.6184599111503791,
+  "p95_floor_error_mm": 0.6994575886313052
+}

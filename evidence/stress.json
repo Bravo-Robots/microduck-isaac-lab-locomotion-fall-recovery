@@ -1,0 +1,398 @@
+[
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.12007114034063626,
+    "case": "ramp",
+    "parameter": 3,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 1.8800000000000001,
+    "angle": 90,
+    "impulse_ns": 0.36,
+    "peak_deg": 85.97073446580568,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 2.22,
+    "after_m": 0.10591202974319458,
+    "result": "recovered"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.12143652219916778,
+    "case": "ramp",
+    "parameter": 3,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 1.72,
+    "angle": 270,
+    "impulse_ns": 0.36,
+    "peak_deg": 90.91534984415456,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 2.64,
+    "after_m": 0.10005371272563934,
+    "result": "recovered"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.11793325535537394,
+    "case": "ramp",
+    "parameter": 6,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 1.94,
+    "angle": 90,
+    "impulse_ns": 0.36,
+    "peak_deg": 85.46205036688451,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 2.12,
+    "after_m": 0.11349697411060333,
+    "result": "recovered"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.12830863267013104,
+    "case": "ramp",
+    "parameter": 6,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 1.68,
+    "angle": 270,
+    "impulse_ns": 0.36,
+    "peak_deg": 93.58550838124974,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 2.8000000000000003,
+    "after_m": 0.06431156396865845,
+    "result": "recovered"
+  },
+  {
+    "left_surface": true,
+    "falls_before_push": false,
+    "final_clearance_m": 0.10917060043417237,
+    "case": "ramp",
+    "parameter": 10,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 2.12,
+    "angle": 90,
+    "impulse_ns": 0.36,
+    "peak_deg": 153.91233357864317,
+    "falls": 2,
+    "rises": 1,
+    "retries": 1,
+    "duration_s": 9.38,
+    "after_m": 0.16808506846427917,
+    "result": "failed"
+  },
+  {
+    "left_surface": true,
+    "falls_before_push": false,
+    "final_clearance_m": 0.13521281472546143,
+    "case": "ramp",
+    "parameter": 10,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 1.62,
+    "angle": 270,
+    "impulse_ns": 0.36,
+    "peak_deg": 176.129512261366,
+    "falls": 2,
+    "rises": 1,
+    "retries": 1,
+    "duration_s": 10.14,
+    "after_m": 0.8615028262138367,
+    "result": "failed"
+  },
+  {
+    "left_surface": true,
+    "falls_before_push": true,
+    "final_clearance_m": 0.13604549679900657,
+    "case": "ramp",
+    "parameter": 15.47,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 1.22,
+    "angle": 90,
+    "impulse_ns": 0.36,
+    "peak_deg": 159.17689489500592,
+    "falls": 1,
+    "rises": 0,
+    "retries": 0,
+    "duration_s": null,
+    "after_m": 0,
+    "result": "failed"
+  },
+  {
+    "left_surface": true,
+    "falls_before_push": true,
+    "final_clearance_m": 0.05765920033094574,
+    "case": "ramp",
+    "parameter": 15.47,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 1.22,
+    "angle": 270,
+    "impulse_ns": 0.36,
+    "peak_deg": 147.93888593229426,
+    "falls": 1,
+    "rises": 0,
+    "retries": 0,
+    "duration_s": null,
+    "after_m": 0,
+    "result": "failed"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.12036138027906418,
+    "case": "wall",
+    "parameter": 0.14,
+    "contacts_s": {
+      "/Ground": 0.0,
+      "/Wall": 1.595
+    },
+    "first_fall_s": null,
+    "angle": 90,
+    "impulse_ns": 0.36,
+    "peak_deg": 22.285109699107498,
+    "falls": 0,
+    "rises": 0,
+    "retries": 0,
+    "duration_s": null,
+    "after_m": 0,
+    "result": "resisted"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.12067633122205734,
+    "case": "wall",
+    "parameter": 0.14,
+    "contacts_s": {
+      "/Ground": 0.0,
+      "/Wall": 1.645
+    },
+    "first_fall_s": null,
+    "angle": 270,
+    "impulse_ns": 0.36,
+    "peak_deg": 23.186190182739463,
+    "falls": 0,
+    "rises": 0,
+    "retries": 0,
+    "duration_s": null,
+    "after_m": 0,
+    "result": "resisted"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.12054864317178726,
+    "case": "wall",
+    "parameter": 0.21,
+    "contacts_s": {
+      "/Ground": 0.0,
+      "/Wall": 1.72
+    },
+    "first_fall_s": 2.3000000000000003,
+    "angle": 90,
+    "impulse_ns": 0.36,
+    "peak_deg": 88.97789668155345,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 2.8000000000000003,
+    "after_m": 0.08409696072340012,
+    "result": "recovered"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.11905188113451004,
+    "case": "wall",
+    "parameter": 0.21,
+    "contacts_s": {
+      "/Ground": 0.0,
+      "/Wall": 1.76
+    },
+    "first_fall_s": 1.76,
+    "angle": 270,
+    "impulse_ns": 0.36,
+    "peak_deg": 138.59232366521718,
+    "falls": 2,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 3.46,
+    "after_m": 0.0900760367512703,
+    "result": "failed"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.11792425066232681,
+    "case": "wall",
+    "parameter": 0.28,
+    "contacts_s": {
+      "/Ground": 0.0,
+      "/Wall": 1.835
+    },
+    "first_fall_s": 1.8,
+    "angle": 90,
+    "impulse_ns": 0.36,
+    "peak_deg": 87.99992630671063,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 2.36,
+    "after_m": 0.09386055916547775,
+    "result": "recovered"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.12107599526643753,
+    "case": "wall",
+    "parameter": 0.28,
+    "contacts_s": {
+      "/Ground": 0.0,
+      "/Wall": 1.875
+    },
+    "first_fall_s": 1.76,
+    "angle": 270,
+    "impulse_ns": 0.36,
+    "peak_deg": 86.2362454744691,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 2.18,
+    "after_m": 0.08024211972951889,
+    "result": "recovered"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.1185387521982193,
+    "case": "balls",
+    "parameter": 1.0,
+    "contacts_s": {
+      "/Ground": 0.0,
+      "/Hit0": 1.57,
+      "/Hit1": 1.97
+    },
+    "first_fall_s": 2.02,
+    "angle": 0,
+    "impulse_ns": 0,
+    "peak_deg": 87.09969390583069,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 2.6,
+    "after_m": 0.13173778355121613,
+    "result": "recovered"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.11941265314817429,
+    "case": "balls",
+    "parameter": 1.3,
+    "contacts_s": {
+      "/Ground": 0.0,
+      "/Hit0": 1.3900000000000001,
+      "/Hit1": 1.7
+    },
+    "first_fall_s": 1.98,
+    "angle": 0,
+    "impulse_ns": 0,
+    "peak_deg": 139.1907920666613,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 2.2800000000000002,
+    "after_m": 0.13230828940868378,
+    "result": "recovered"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.11861824989318848,
+    "case": "balls",
+    "parameter": 1.6,
+    "contacts_s": {
+      "/Ground": 0.0,
+      "/Hit0": 1.29,
+      "/Hit1": 1.56
+    },
+    "first_fall_s": 2.12,
+    "angle": 0,
+    "impulse_ns": 0,
+    "peak_deg": 154.0672317287984,
+    "falls": 2,
+    "rises": 2,
+    "retries": 0,
+    "duration_s": 7.68,
+    "after_m": 0.13557405769824982,
+    "result": "recovered"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.11911357939243317,
+    "case": "balls",
+    "parameter": 2.0,
+    "contacts_s": {
+      "/Ground": 0.0,
+      "/Hit0": 1.2,
+      "/Hit1": 1.415
+    },
+    "first_fall_s": 2.02,
+    "angle": 0,
+    "impulse_ns": 0,
+    "peak_deg": 125.72214252022039,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 2.08,
+    "after_m": 0.13352005183696747,
+    "result": "recovered"
+  },
+  {
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.12019221484661102,
+    "case": "balls",
+    "parameter": 2.4,
+    "contacts_s": {
+      "/Ground": 0.0,
+      "/Hit0": 1.1300000000000001,
+      "/Hit1": 1.325
+    },
+    "first_fall_s": null,
+    "angle": 0,
+    "impulse_ns": 0,
+    "peak_deg": 9.150149468898828,
+    "falls": 0,
+    "rises": 0,
+    "retries": 0,
+    "duration_s": null,
+    "after_m": 0,
+    "result": "resisted"
+  }
+]

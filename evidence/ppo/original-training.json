@@ -1,0 +1,722 @@
+[
+  {
+    "update": 1,
+    "reward": 3.37821888923645,
+    "walking": 0.17578125,
+    "samples": 12800
+  },
+  {
+    "update": 2,
+    "reward": 2.502741813659668,
+    "walking": 0.02734375,
+    "samples": 25600
+  },
+  {
+    "update": 3,
+    "reward": 2.3851606845855713,
+    "walking": 0.03515625,
+    "samples": 38400
+  },
+  {
+    "update": 4,
+    "reward": 2.197582721710205,
+    "walking": 0.0625,
+    "samples": 51200
+  },
+  {
+    "update": 5,
+    "reward": 1.7096383571624756,
+    "walking": 0.0703125,
+    "samples": 64000
+  },
+  {
+    "update": 6,
+    "reward": 0.6241768598556519,
+    "walking": 0.03125,
+    "samples": 76800
+  },
+  {
+    "update": 7,
+    "reward": 3.3707170486450195,
+    "walking": 0.1484375,
+    "samples": 89600
+  },
+  {
+    "update": 8,
+    "reward": 2.565417528152466,
+    "walking": 0.0546875,
+    "samples": 102400
+  },
+  {
+    "update": 9,
+    "reward": 2.4230499267578125,
+    "walking": 0.046875,
+    "samples": 115200
+  },
+  {
+    "update": 10,
+    "reward": 2.120732545852661,
+    "walking": 0.0625,
+    "samples": 128000
+  },
+  {
+    "update": 11,
+    "reward": 1.7061986923217773,
+    "walking": 0.03515625,
+    "samples": 140800
+  },
+  {
+    "update": 12,
+    "reward": 0.6362756490707397,
+    "walking": 0.03125,
+    "samples": 153600
+  },
+  {
+    "update": 13,
+    "reward": 3.439023971557617,
+    "walking": 0.203125,
+    "samples": 166400
+  },
+  {
+    "update": 14,
+    "reward": 2.5507402420043945,
+    "walking": 0.05078125,
+    "samples": 179200
+  },
+  {
+    "update": 15,
+    "reward": 2.316495418548584,
+    "walking": 0.0703125,
+    "samples": 192000
+  },
+  {
+    "update": 16,
+    "reward": 2.1265358924865723,
+    "walking": 0.046875,
+    "samples": 204800
+  },
+  {
+    "update": 17,
+    "reward": 1.890247106552124,
+    "walking": 0.0546875,
+    "samples": 217600
+  },
+  {
+    "update": 18,
+    "reward": 0.8162594437599182,
+    "walking": 0.0546875,
+    "samples": 230400
+  },
+  {
+    "update": 19,
+    "reward": 3.4540255069732666,
+    "walking": 0.203125,
+    "samples": 243200
+  },
+  {
+    "update": 20,
+    "reward": 2.609407901763916,
+    "walking": 0.046875,
+    "samples": 256000
+  },
+  {
+    "update": 21,
+    "reward": 2.320145845413208,
+    "walking": 0.06640625,
+    "samples": 268800
+  },
+  {
+    "update": 22,
+    "reward": 2.096778392791748,
+    "walking": 0.0546875,
+    "samples": 281600
+  },
+  {
+    "update": 23,
+    "reward": 1.9523425102233887,
+    "walking": 0.046875,
+    "samples": 294400
+  },
+  {
+    "update": 24,
+    "reward": 0.7747097015380859,
+    "walking": 0.05078125,
+    "samples": 307200
+  },
+  {
+    "update": 25,
+    "reward": 3.5553410053253174,
+    "walking": 0.17578125,
+    "samples": 320000
+  },
+  {
+    "update": 26,
+    "reward": 2.577897787094116,
+    "walking": 0.0390625,
+    "samples": 332800
+  },
+  {
+    "update": 27,
+    "reward": 2.4281609058380127,
+    "walking": 0.07421875,
+    "samples": 345600
+  },
+  {
+    "update": 28,
+    "reward": 1.9771711826324463,
+    "walking": 0.02734375,
+    "samples": 358400
+  },
+  {
+    "update": 29,
+    "reward": 1.7002402544021606,
+    "walking": 0.0390625,
+    "samples": 371200
+  },
+  {
+    "update": 30,
+    "reward": 0.5076361894607544,
+    "walking": 0.0625,
+    "samples": 384000
+  },
+  {
+    "update": 31,
+    "reward": 3.5084903240203857,
+    "walking": 0.16796875,
+    "samples": 396800
+  },
+  {
+    "update": 32,
+    "reward": 2.5860939025878906,
+    "walking": 0.0234375,
+    "samples": 409600
+  },
+  {
+    "update": 33,
+    "reward": 2.4205567836761475,
+    "walking": 0.04296875,
+    "samples": 422400
+  },
+  {
+    "update": 34,
+    "reward": 2.3060457706451416,
+    "walking": 0.0390625,
+    "samples": 435200
+  },
+  {
+    "update": 35,
+    "reward": 1.8565441370010376,
+    "walking": 0.05859375,
+    "samples": 448000
+  },
+  {
+    "update": 36,
+    "reward": 0.6972747445106506,
+    "walking": 0.05078125,
+    "samples": 460800
+  },
+  {
+    "update": 37,
+    "reward": 3.444162607192993,
+    "walking": 0.140625,
+    "samples": 473600
+  },
+  {
+    "update": 38,
+    "reward": 2.5032172203063965,
+    "walking": 0.0546875,
+    "samples": 486400
+  },
+  {
+    "update": 39,
+    "reward": 2.394472599029541,
+    "walking": 0.0625,
+    "samples": 499200
+  },
+  {
+    "update": 40,
+    "reward": 2.1058156490325928,
+    "walking": 0.07421875,
+    "samples": 512000
+  },
+  {
+    "update": 41,
+    "reward": 1.708962321281433,
+    "walking": 0.04296875,
+    "samples": 524800
+  },
+  {
+    "update": 42,
+    "reward": 0.7302049994468689,
+    "walking": 0.046875,
+    "samples": 537600
+  },
+  {
+    "update": 43,
+    "reward": 3.6889922618865967,
+    "walking": 0.203125,
+    "samples": 550400
+  },
+  {
+    "update": 44,
+    "reward": 2.679926633834839,
+    "walking": 0.05859375,
+    "samples": 563200
+  },
+  {
+    "update": 45,
+    "reward": 2.466585636138916,
+    "walking": 0.08203125,
+    "samples": 576000
+  },
+  {
+    "update": 46,
+    "reward": 2.1627304553985596,
+    "walking": 0.05859375,
+    "samples": 588800
+  },
+  {
+    "update": 47,
+    "reward": 1.6809836626052856,
+    "walking": 0.046875,
+    "samples": 601600
+  },
+  {
+    "update": 48,
+    "reward": 0.6639694571495056,
+    "walking": 0.04296875,
+    "samples": 614400
+  },
+  {
+    "update": 49,
+    "reward": 3.648944616317749,
+    "walking": 0.203125,
+    "samples": 627200
+  },
+  {
+    "update": 50,
+    "reward": 2.45241641998291,
+    "walking": 0.0546875,
+    "samples": 640000
+  },
+  {
+    "update": 51,
+    "reward": 2.3737356662750244,
+    "walking": 0.078125,
+    "samples": 652800
+  },
+  {
+    "update": 52,
+    "reward": 1.9778721332550049,
+    "walking": 0.05859375,
+    "samples": 665600
+  },
+  {
+    "update": 53,
+    "reward": 1.4024654626846313,
+    "walking": 0.046875,
+    "samples": 678400
+  },
+  {
+    "update": 54,
+    "reward": 0.502785861492157,
+    "walking": 0.04296875,
+    "samples": 691200
+  },
+  {
+    "update": 55,
+    "reward": 3.8000752925872803,
+    "walking": 0.28515625,
+    "samples": 704000
+  },
+  {
+    "update": 56,
+    "reward": 2.6785707473754883,
+    "walking": 0.0546875,
+    "samples": 716800
+  },
+  {
+    "update": 57,
+    "reward": 2.202523708343506,
+    "walking": 0.0546875,
+    "samples": 729600
+  },
+  {
+    "update": 58,
+    "reward": 2.019970655441284,
+    "walking": 0.05859375,
+    "samples": 742400
+  },
+  {
+    "update": 59,
+    "reward": 1.6732827425003052,
+    "walking": 0.046875,
+    "samples": 755200
+  },
+  {
+    "update": 60,
+    "reward": 0.8206193447113037,
+    "walking": 0.02734375,
+    "samples": 768000
+  },
+  {
+    "update": 61,
+    "reward": 3.4473516941070557,
+    "walking": 0.2265625,
+    "samples": 780800
+  },
+  {
+    "update": 62,
+    "reward": 2.606072425842285,
+    "walking": 0.05859375,
+    "samples": 793600
+  },
+  {
+    "update": 63,
+    "reward": 2.3426895141601562,
+    "walking": 0.07421875,
+    "samples": 806400
+  },
+  {
+    "update": 64,
+    "reward": 2.2188665866851807,
+    "walking": 0.046875,
+    "samples": 819200
+  },
+  {
+    "update": 65,
+    "reward": 1.6507433652877808,
+    "walking": 0.05078125,
+    "samples": 832000
+  },
+  {
+    "update": 66,
+    "reward": 0.5407077074050903,
+    "walking": 0.0390625,
+    "samples": 844800
+  },
+  {
+    "update": 67,
+    "reward": 3.5807530879974365,
+    "walking": 0.23828125,
+    "samples": 857600
+  },
+  {
+    "update": 68,
+    "reward": 2.65966796875,
+    "walking": 0.05078125,
+    "samples": 870400
+  },
+  {
+    "update": 69,
+    "reward": 2.4323203563690186,
+    "walking": 0.078125,
+    "samples": 883200
+  },
+  {
+    "update": 70,
+    "reward": 2.2275726795196533,
+    "walking": 0.0546875,
+    "samples": 896000
+  },
+  {
+    "update": 71,
+    "reward": 1.5956335067749023,
+    "walking": 0.0546875,
+    "samples": 908800
+  },
+  {
+    "update": 72,
+    "reward": 0.643315315246582,
+    "walking": 0.0625,
+    "samples": 921600
+  },
+  {
+    "update": 73,
+    "reward": 3.4753875732421875,
+    "walking": 0.19140625,
+    "samples": 934400
+  },
+  {
+    "update": 74,
+    "reward": 2.6345455646514893,
+    "walking": 0.05078125,
+    "samples": 947200
+  },
+  {
+    "update": 75,
+    "reward": 2.4106204509735107,
+    "walking": 0.0625,
+    "samples": 960000
+  },
+  {
+    "update": 76,
+    "reward": 2.320552110671997,
+    "walking": 0.0390625,
+    "samples": 972800
+  },
+  {
+    "update": 77,
+    "reward": 1.5934923887252808,
+    "walking": 0.05859375,
+    "samples": 985600
+  },
+  {
+    "update": 78,
+    "reward": 0.5877312421798706,
+    "walking": 0.0703125,
+    "samples": 998400
+  },
+  {
+    "update": 79,
+    "reward": 3.570707082748413,
+    "walking": 0.2109375,
+    "samples": 1011200
+  },
+  {
+    "update": 80,
+    "reward": 2.6370832920074463,
+    "walking": 0.05859375,
+    "samples": 1024000
+  },
+  {
+    "update": 81,
+    "reward": 2.534453868865967,
+    "walking": 0.05859375,
+    "samples": 1036800
+  },
+  {
+    "update": 82,
+    "reward": 2.1392040252685547,
+    "walking": 0.0703125,
+    "samples": 1049600
+  },
+  {
+    "update": 83,
+    "reward": 1.709190011024475,
+    "walking": 0.0546875,
+    "samples": 1062400
+  },
+  {
+    "update": 84,
+    "reward": 0.7221501469612122,
+    "walking": 0.046875,
+    "samples": 1075200
+  },
+  {
+    "update": 85,
+    "reward": 3.6747472286224365,
+    "walking": 0.24609375,
+    "samples": 1088000
+  },
+  {
+    "update": 86,
+    "reward": 2.703070878982544,
+    "walking": 0.04296875,
+    "samples": 1100800
+  },
+  {
+    "update": 87,
+    "reward": 2.493434429168701,
+    "walking": 0.0625,
+    "samples": 1113600
+  },
+  {
+    "update": 88,
+    "reward": 2.1316118240356445,
+    "walking": 0.05078125,
+    "samples": 1126400
+  },
+  {
+    "update": 89,
+    "reward": 1.7088934183120728,
+    "walking": 0.046875,
+    "samples": 1139200
+  },
+  {
+    "update": 90,
+    "reward": 0.6759025454521179,
+    "walking": 0.04296875,
+    "samples": 1152000
+  },
+  {
+    "update": 91,
+    "reward": 3.436475992202759,
+    "walking": 0.1875,
+    "samples": 1164800
+  },
+  {
+    "update": 92,
+    "reward": 2.650291919708252,
+    "walking": 0.06640625,
+    "samples": 1177600
+  },
+  {
+    "update": 93,
+    "reward": 2.4391555786132812,
+    "walking": 0.06640625,
+    "samples": 1190400
+  },
+  {
+    "update": 94,
+    "reward": 2.051363229751587,
+    "walking": 0.0234375,
+    "samples": 1203200
+  },
+  {
+    "update": 95,
+    "reward": 1.8150631189346313,
+    "walking": 0.04296875,
+    "samples": 1216000
+  },
+  {
+    "update": 96,
+    "reward": 0.6398324966430664,
+    "walking": 0.0546875,
+    "samples": 1228800
+  },
+  {
+    "update": 97,
+    "reward": 3.662964344024658,
+    "walking": 0.25390625,
+    "samples": 1241600
+  },
+  {
+    "update": 98,
+    "reward": 2.7549328804016113,
+    "walking": 0.0546875,
+    "samples": 1254400
+  },
+  {
+    "update": 99,
+    "reward": 2.4492897987365723,
+    "walking": 0.0546875,
+    "samples": 1267200
+  },
+  {
+    "update": 100,
+    "reward": 2.2736847400665283,
+    "walking": 0.07421875,
+    "samples": 1280000
+  },
+  {
+    "update": 101,
+    "reward": 1.7564432621002197,
+    "walking": 0.05859375,
+    "samples": 1292800
+  },
+  {
+    "update": 102,
+    "reward": 0.8851779103279114,
+    "walking": 0.05078125,
+    "samples": 1305600
+  },
+  {
+    "update": 103,
+    "reward": 3.9238531589508057,
+    "walking": 0.23828125,
+    "samples": 1318400
+  },
+  {
+    "update": 104,
+    "reward": 2.659158229827881,
+    "walking": 0.0546875,
+    "samples": 1331200
+  },
+  {
+    "update": 105,
+    "reward": 2.356232166290283,
+    "walking": 0.04296875,
+    "samples": 1344000
+  },
+  {
+    "update": 106,
+    "reward": 2.1659440994262695,
+    "walking": 0.07421875,
+    "samples": 1356800
+  },
+  {
+    "update": 107,
+    "reward": 1.7675285339355469,
+    "walking": 0.078125,
+    "samples": 1369600
+  },
+  {
+    "update": 108,
+    "reward": 0.7681538462638855,
+    "walking": 0.05078125,
+    "samples": 1382400
+  },
+  {
+    "update": 109,
+    "reward": 3.808640241622925,
+    "walking": 0.19921875,
+    "samples": 1395200
+  },
+  {
+    "update": 110,
+    "reward": 2.7158501148223877,
+    "walking": 0.0546875,
+    "samples": 1408000
+  },
+  {
+    "update": 111,
+    "reward": 2.5292201042175293,
+    "walking": 0.09375,
+    "samples": 1420800
+  },
+  {
+    "update": 112,
+    "reward": 2.1840529441833496,
+    "walking": 0.046875,
+    "samples": 1433600
+  },
+  {
+    "update": 113,
+    "reward": 1.7980560064315796,
+    "walking": 0.078125,
+    "samples": 1446400
+  },
+  {
+    "update": 114,
+    "reward": 0.7458954453468323,
+    "walking": 0.07421875,
+    "samples": 1459200
+  },
+  {
+    "update": 115,
+    "reward": 3.5305962562561035,
+    "walking": 0.12890625,
+    "samples": 1472000
+  },
+  {
+    "update": 116,
+    "reward": 2.5715689659118652,
+    "walking": 0.06640625,
+    "samples": 1484800
+  },
+  {
+    "update": 117,
+    "reward": 2.5574779510498047,
+    "walking": 0.05859375,
+    "samples": 1497600
+  },
+  {
+    "update": 118,
+    "reward": 2.1264638900756836,
+    "walking": 0.05078125,
+    "samples": 1510400
+  },
+  {
+    "update": 119,
+    "reward": 1.6490365266799927,
+    "walking": 0.0625,
+    "samples": 1523200
+  },
+  {
+    "update": 120,
+    "reward": 0.4663318395614624,
+    "walking": 0.0546875,
+    "samples": 1536000
+  }
+]

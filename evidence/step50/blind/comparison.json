@@ -1,0 +1,93 @@
+{
+  "landing": {
+    "groups": {
+      "1/+15": {
+        "total": 192,
+        "stable": 3,
+        "passed": 0,
+        "ids": []
+      },
+      "1/-15": {
+        "total": 192,
+        "stable": 0,
+        "passed": 0,
+        "ids": []
+      },
+      "2/+15": {
+        "total": 192,
+        "stable": 0,
+        "passed": 0,
+        "ids": []
+      },
+      "2/-15": {
+        "total": 192,
+        "stable": 16,
+        "passed": 1,
+        "ids": [
+          363
+        ]
+      }
+    },
+    "passed": 1,
+    "stable": 19,
+    "feet": {
+      "left": {
+        "samples": 11151,
+        "mean_cm_s": 12.551193237304688,
+        "p95_cm_s": 53.438392639160156,
+        "over_3cm_s": 0.5224643529728276
+      },
+      "right": {
+        "samples": 12675,
+        "mean_cm_s": 10.644888877868652,
+        "p95_cm_s": 62.31796646118164,
+        "over_3cm_s": 0.44978303747534515
+      }
+    }
+  },
+  "continuous": {
+    "groups": {
+      "1/+15": {
+        "total": 192,
+        "stable": 3,
+        "passed": 0,
+        "ids": []
+      },
+      "1/-15": {
+        "total": 192,
+        "stable": 0,
+        "passed": 0,
+        "ids": []
+      },
+      "2/+15": {
+        "total": 192,
+        "stable": 0,
+        "passed": 0,
+        "ids": []
+      },
+      "2/-15": {
+        "total": 192,
+        "stable": 13,
+        "passed": 0,
+        "ids": []
+      }
+    },
+    "passed": 0,
+    "stable": 16,
+    "feet": {
+      "left": {
+        "samples": 10925,
+        "mean_cm_s": 12.808918952941895,
+        "p95_cm_s": 54.21333694458008,
+        "over_3cm_s": 0.5240274599542334
+      },
+      "right": {
+        "samples": 12141,
+        "mean_cm_s": 10.7979097366333,
+        "p95_cm_s": 63.06568908691406,
+        "over_3cm_s": 0.4665184086978008
+      }
+    }
+  },
+  "max_abs_rad": 0.006065349094569683
+}

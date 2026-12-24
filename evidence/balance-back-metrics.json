@@ -1,0 +1,206 @@
+{
+  "status": "goal",
+  "seconds": 43.0,
+  "wall_s": 58.14566229700176,
+  "fps": 7.412418794002183,
+  "plans": 431,
+  "recoveries": 2,
+  "scenario": "objects",
+  "seed": "73",
+  "hz": 10,
+  "free_base": true,
+  "contact_pairs": [
+    "/Duck/B1//Ground",
+    "/Duck/B10//Ground",
+    "/Duck/B15//Ground",
+    "/Duck/B6//Ground"
+  ],
+  "obstacle_reports": 0,
+  "goal_distance_m": 0.1670145225829896,
+  "classes": [
+    "BALON",
+    "CAJA",
+    "CONO",
+    "OBJETO",
+    "RAMPA"
+  ],
+  "events": [
+    {
+      "action": "AVANCE",
+      "start": 0.0,
+      "end": 1.2,
+      "x0": 0.0036353631876409054,
+      "x1": 0.08793798834085464
+    },
+    {
+      "action": "CAÍDA",
+      "start": 1.3,
+      "end": 1.7,
+      "x0": 0.06543867290019989,
+      "x1": 0.00700161699205637
+    },
+    {
+      "action": "LEVANTARSE",
+      "start": 1.8,
+      "end": 5.4,
+      "x0": 0.006858232896775007,
+      "x1": 0.33417269587516785
+    },
+    {
+      "action": "ESTABILIZAR",
+      "start": 5.5,
+      "end": 6.0,
+      "x0": 0.33682864904403687,
+      "x1": 0.33675557374954224
+    },
+    {
+      "action": "AVANCE",
+      "start": 6.1,
+      "end": 14.8,
+      "x0": 0.33658796548843384,
+      "x1": 1.3480170965194702
+    },
+    {
+      "action": "CEDER PASO",
+      "start": 14.9,
+      "end": 15.5,
+      "x0": 1.358101487159729,
+      "x1": 1.3617981672286987
+    },
+    {
+      "action": "RETROCESO",
+      "start": 15.6,
+      "end": 16.3,
+      "x0": 1.3616362810134888,
+      "x1": 1.3381417989730835
+    },
+    {
+      "action": "CEDER PASO",
+      "start": 16.4,
+      "end": 17.7,
+      "x0": 1.3283110857009888,
+      "x1": 1.318812608718872
+    },
+    {
+      "action": "AVANCE",
+      "start": 17.8,
+      "end": 32.3,
+      "x0": 1.3187676668167114,
+      "x1": 2.787872791290283
+    },
+    {
+      "action": "CEDER PASO",
+      "start": 32.4,
+      "end": 33.0,
+      "x0": 2.7974677085876465,
+      "x1": 2.7986538410186768
+    },
+    {
+      "action": "RETROCESO",
+      "start": 33.1,
+      "end": 33.8,
+      "x0": 2.798523426055908,
+      "x1": 2.7711706161499023
+    },
+    {
+      "action": "AVANCE",
+      "start": 33.9,
+      "end": 43.0,
+      "x0": 2.7613883018493652,
+      "x1": 3.700888156890869
+    }
+  ],
+  "moving_ball_tracks": {
+    "6": {
+      "first_s": 0.8,
+      "samples": 4,
+      "last_s": 1.2
+    },
+    "8": {
+      "first_s": 9.6,
+      "samples": 18,
+      "last_s": 15.0
+    },
+    "9": {
+      "first_s": 13.6,
+      "samples": 64,
+      "last_s": 19.9
+    },
+    "15": {
+      "first_s": 31.1,
+      "samples": 49,
+      "last_s": 36.2
+    }
+  },
+  "choice_changes": 50,
+  "max_tilt_deg": 133.42615836948582,
+  "min_base_height_m": 0.05116387829184532,
+  "foot_height_ranges_m": [
+    0.17633336037397385,
+    0.2099253386259079
+  ],
+  "ball_crossings_s": [
+    [
+      4.3
+    ],
+    [
+      14.1
+    ],
+    [
+      30.8
+    ]
+  ],
+  "ball_ranges_m": [
+    11.094921708106995,
+    7.709484696388245,
+    4.623991370201111
+  ],
+  "measured_rtf": 0.7395220606545101,
+  "falls": 1,
+  "upright_returns": 1,
+  "onnx_calls": 251,
+  "head_or_body_ground_s": [
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0,
+    2.1,
+    2.2,
+    2.3,
+    3.8,
+    3.9,
+    4.2,
+    4.3,
+    4.4
+  ],
+  "transitions": [
+    {
+      "t": 1.3,
+      "state": "CAÍDA"
+    },
+    {
+      "t": 1.8,
+      "state": "LEVANTARSE"
+    },
+    {
+      "t": 5.5,
+      "state": "ESTABILIZAR"
+    },
+    {
+      "t": 6.1,
+      "state": "MARCHA"
+    }
+  ],
+  "post_return_displacement_m": 3.36539229224418,
+  "post_return_visual_plans": 326,
+  "post_return_choices": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

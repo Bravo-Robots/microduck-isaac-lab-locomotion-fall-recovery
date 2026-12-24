@@ -1,0 +1,142 @@
+[
+  {
+    "early_m": 0.02777922712266445,
+    "alternating_lifts": 3,
+    "peak_lift_mm": [
+      3.0003626432160666,
+      3.746032033819301
+    ],
+    "rise_context": "climb",
+    "support_changes": 1,
+    "forward_m": 0.13251937669449942,
+    "tread": false,
+    "upright_s": 3.9,
+    "adapter": "incline",
+    "held_s": 3.0,
+    "end_y": -0.806821346282959,
+    "end_x": 0.23499974608421326,
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.1225850743857766,
+    "case": "ramp",
+    "parameter": 10,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 2.68,
+    "angle": 90,
+    "impulse_ns": 0.36,
+    "peak_deg": 137.7204967992226,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 3.0,
+    "after_m": 0.1567271649837494,
+    "result": "recovered"
+  },
+  {
+    "early_m": 0.07019169628620148,
+    "alternating_lifts": 12,
+    "peak_lift_mm": [
+      16.960551085526333,
+      5.304757834096796
+    ],
+    "rise_context": "incline",
+    "support_changes": 10,
+    "forward_m": 0.23654170606434258,
+    "tread": false,
+    "upright_s": 3.92,
+    "adapter": "incline",
+    "held_s": 3.0,
+    "end_y": -1.6129517555236816,
+    "end_x": -0.04805051535367966,
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.11976406983517585,
+    "case": "ramp",
+    "parameter": 10,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 1.6600000000000001,
+    "angle": 270,
+    "impulse_ns": 0.36,
+    "peak_deg": 140.85437109911538,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 5.54,
+    "after_m": 0.2533904016017914,
+    "result": "recovered"
+  },
+  {
+    "early_m": 0.026552964001893997,
+    "alternating_lifts": 0,
+    "peak_lift_mm": [
+      0.134263396368379,
+      9.189051123136716
+    ],
+    "rise_context": "steep",
+    "support_changes": 0,
+    "forward_m": 0.09760156399514755,
+    "tread": false,
+    "upright_s": 3.92,
+    "adapter": "steep",
+    "held_s": 3.0,
+    "end_y": -0.6587461233139038,
+    "end_x": -0.03790377080440521,
+    "left_surface": false,
+    "falls_before_push": false,
+    "final_clearance_m": 0.11965628237805093,
+    "case": "ramp",
+    "parameter": 15,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 1.92,
+    "angle": 90,
+    "impulse_ns": 0.36,
+    "peak_deg": 104.86962328982767,
+    "falls": 1,
+    "rises": 1,
+    "retries": 0,
+    "duration_s": 2.1,
+    "after_m": 0.11919081956148148,
+    "result": "recovered"
+  },
+  {
+    "early_m": 0.0,
+    "alternating_lifts": 0,
+    "peak_lift_mm": [
+      0.0,
+      0.0
+    ],
+    "rise_context": null,
+    "support_changes": 0,
+    "forward_m": 0.0,
+    "tread": false,
+    "upright_s": 0.22,
+    "adapter": "steep",
+    "held_s": 0.0,
+    "end_y": -2.000030279159546,
+    "end_x": 0.5480783581733704,
+    "left_surface": true,
+    "falls_before_push": false,
+    "final_clearance_m": 0.11284941254826464,
+    "case": "ramp",
+    "parameter": 15,
+    "contacts_s": {
+      "/Ground": 0.0
+    },
+    "first_fall_s": 1.58,
+    "angle": 270,
+    "impulse_ns": 0.36,
+    "peak_deg": 168.91793010622632,
+    "falls": 1,
+    "rises": 0,
+    "retries": 0,
+    "duration_s": null,
+    "after_m": 0,
+    "result": "failed"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "rise": {
+    "total": 256,
+    "stable_last_40": 12,
+    "stable_3s": 12,
+    "alternating": 0,
+    "walking": 0
+  },
+  "shift": {
+    "total": 256,
+    "stable_last_40": 247,
+    "stable_3s": 247,
+    "alternating": 71,
+    "walking": 0
+  },
+  "short": {
+    "total": 256,
+    "stable_last_40": 226,
+    "stable_3s": 247,
+    "alternating": 216,
+    "walking": 137
+  },
+  "walk": {
+    "total": 256,
+    "stable_last_40": 69,
+    "stable_3s": 189,
+    "alternating": 150,
+    "walking": 69
+  }
+}

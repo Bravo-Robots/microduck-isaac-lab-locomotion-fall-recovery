@@ -1,0 +1,44 @@
+[
+  {
+    "seed": "73",
+    "status": "goal",
+    "seconds": 39.4,
+    "wall_s": 40.540021316001,
+    "fps": 9.74345812304975,
+    "measured_rtf": 0.971879114045975,
+    "plans": 395,
+    "obstacle_reports": 0,
+    "max_tilt_deg": 11.129637866131503,
+    "run": "free73",
+    "different_choices": 0,
+    "max_xy_difference_m": 0.0
+  },
+  {
+    "seed": "73",
+    "status": "goal",
+    "seconds": 39.4,
+    "wall_s": 49.6576721019992,
+    "fps": 7.954460676059309,
+    "measured_rtf": 0.7934322800930045,
+    "plans": 395,
+    "obstacle_reports": 0,
+    "max_tilt_deg": 11.129637866131503,
+    "run": "window73",
+    "different_choices": 0,
+    "max_xy_difference_m": 0.0
+  },
+  {
+    "seed": "73",
+    "status": "goal",
+    "seconds": 39.4,
+    "wall_s": 40.65415499299888,
+    "fps": 9.716104050570564,
+    "measured_rtf": 0.9691506318796969,
+    "plans": 395,
+    "obstacle_reports": 0,
+    "max_tilt_deg": 11.129637866131503,
+    "run": "fast73",
+    "different_choices": 0,
+    "max_xy_difference_m": 0.0
+  }
+]

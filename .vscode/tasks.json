@@ -1,0 +1,421 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Isaac Lab · Evaluar recuperación en rampas de 15°",
+      "type": "process",
+      "command": "${workspaceFolder}/evaluate.sh",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Auditar deslizamiento",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": [
+        "-m",
+        "lab.reliability",
+        "evidence/population"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Entrenar y seleccionar apoyos",
+      "type": "process",
+      "command": "${workspaceFolder}/stance.sh",
+      "args": [
+        "train"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Validar 1536 caídas",
+      "args": [
+        "settled"
+      ],
+      "type": "process",
+      "command": "${workspaceFolder}/stance.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Entrenar PPO continuo a 50 Hz",
+      "type": "process",
+      "command": "${workspaceFolder}/step50.sh",
+      "args": [
+        "train"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Evaluar PPO continuo a 50 Hz",
+      "type": "process",
+      "command": "${workspaceFolder}/step50.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Entrenar PPO residual desde ambos costados",
+      "type": "process",
+      "command": "${workspaceFolder}/landing.sh",
+      "args": [
+        "train"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Evaluar PPO residual desde ambos costados",
+      "type": "process",
+      "command": "${workspaceFolder}/landing.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Entrenar transición plantar",
+      "type": "process",
+      "command": "${workspaceFolder}/contact.sh",
+      "args": [
+        "train"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Evaluar transición plantar",
+      "type": "process",
+      "command": "${workspaceFolder}/contact.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Evaluar currículo a 15°",
+      "type": "process",
+      "command": "${workspaceFolder}/curriculum.sh",
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Entrenar PPO con contacto plantar",
+      "type": "process",
+      "command": "${workspaceFolder}/lab.sh",
+      "args": [
+        "--profile",
+        "transfer",
+        "--envs",
+        "256",
+        "--updates",
+        "144",
+        "--output",
+        "build/lab-transfer"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac Lab · Evaluar PPO en rampas de 15 grados",
+      "type": "process",
+      "command": "${workspaceFolder}/lab.sh",
+      "args": [
+        "--evaluate",
+        "--profile",
+        "transfer",
+        "--envs",
+        "96",
+        "--seed",
+        "109",
+        "--resume",
+        "models/ppo/transfer.pt",
+        "--output",
+        "build/lab-eval"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Marcha durante tres segundos tras levantarse",
+      "type": "process",
+      "command": "${workspaceFolder}/balance.sh",
+      "args": [
+        "--stress"
+      ],
+      "options": {
+        "env": {
+          "DUCK_LONG": "1",
+          "DUCK_WALK_TICKS": "600",
+          "DUCK_REPORT": "build/rtx/long.json"
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Comparar rampas y paredes con política ajustada",
+      "type": "process",
+      "command": "${workspaceFolder}/balance.sh",
+      "args": [
+        "--stress"
+      ],
+      "options": {
+        "env": {
+          "DUCK_AUDIT": "1",
+          "DUCK_REPORT": "build/rtx/terrain-adapted.json"
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "RTX · Medir presentación y sincronización RGB-D",
+      "type": "process",
+      "command": "${workspaceFolder}/balance.sh",
+      "args": [
+        "--stream",
+        "--angle",
+        "45",
+        "--output",
+        "build/rtx/display"
+      ],
+      "options": {
+        "env": {
+          "DUCK_SECONDS": "20",
+          "DUCK_SEED": "73",
+          "DUCK_CHECK_DEPTH": "1"
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "RTX · Visor desacoplado y recuperación",
+      "type": "process",
+      "command": "${workspaceFolder}/balance.sh",
+      "args": [
+        "--stream",
+        "--angle",
+        "${input:pushAngle}",
+        "--ready"
+      ],
+      "options": {
+        "env": {
+          "DUCK_SEED": "73"
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Rampas, paredes e impactos consecutivos",
+      "type": "process",
+      "command": "${workspaceFolder}/balance.sh",
+      "args": [
+        "--stress"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Empujón en cualquier dirección",
+      "type": "process",
+      "command": "${workspaceFolder}/balance.sh",
+      "args": [
+        "--angle",
+        "${input:pushAngle}",
+        "--ready"
+      ],
+      "options": {
+        "env": {
+          "DUCK_SEED": "73"
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Evaluar 48 empujones",
+      "type": "process",
+      "command": "${workspaceFolder}/balance.sh",
+      "args": [
+        "--sweep"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Equilibrio RL y navegación",
+      "type": "process",
+      "command": "${workspaceFolder}/balance.sh",
+      "args": [
+        "--ready"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Caída y recuperación RL",
+      "type": "process",
+      "command": "${workspaceFolder}/balance.sh",
+      "args": [
+        "--push",
+        "--ready"
+      ],
+      "options": {
+        "env": {
+          "DUCK_SEED": "73"
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Marcha libre y balones aleatorios",
+      "type": "process",
+      "command": "${workspaceFolder}/free.sh",
+      "args": [
+        "--ready"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Grabar marcha libre a 20 FPS",
+      "type": "process",
+      "command": "${workspaceFolder}/free.sh",
+      "args": [
+        "--headless",
+        "--video",
+        "--output",
+        "build/rtx/free"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Circuito de entrenamiento",
+      "type": "process",
+      "command": "${workspaceFolder}/physx.sh",
+      "args": [
+        "--ready"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Grabar circuito 1080p",
+      "type": "process",
+      "command": "${workspaceFolder}/physx.sh",
+      "args": [
+        "--headless",
+        "--video",
+        "--cinema",
+        "--output",
+        "build/rtx/recording"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Recuperación ante bloqueo",
+      "type": "process",
+      "command": "${workspaceFolder}/physx.sh",
+      "args": [
+        "--blocked",
+        "--ready"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "PhysX · Cruce con peatones",
+      "type": "process",
+      "command": "${workspaceFolder}/physx.sh",
+      "args": [
+        "--people",
+        "--ready"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac RTX · Cámara y obstáculos móviles",
+      "type": "process",
+      "command": "${workspaceFolder}/rtx.sh",
+      "args": [
+        "--ready"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac RTX · Cruce inverso",
+      "type": "process",
+      "command": "${workspaceFolder}/rtx.sh",
+      "args": [
+        "--mirror",
+        "-1"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Isaac RTX · Evaluar cruces",
+      "type": "process",
+      "command": "${workspaceFolder}/rtx.sh",
+      "args": [
+        "--benchmark"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Preparar entorno",
+      "type": "process",
+      "command": "uv",
+      "args": [
+        "sync",
+        "--frozen"
+      ],
+      "options": {
+        "env": {
+          "MUJOCO_GL": "egl",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "PYTHONPATH": ""
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Pruebas",
+      "type": "process",
+      "command": ".venv/bin/python",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "options": {
+        "env": {
+          "MUJOCO_GL": "egl",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "PYTHONPATH": ""
+        }
+      },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "pushAngle",
+      "type": "promptString",
+      "description": "Ángulo en grados desde +X hacia +Y",
+      "default": "45"
+    },
+    {
+      "id": "seed",
+      "type": "promptString",
+      "description": "Semilla de prueba de 1200 a 1239",
+      "default": "1200"
+    },
+    {
+      "id": "circuit",
+      "type": "pickString",
+      "description": "Circuito de entrenamiento",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "default": "0"
+    }
+  ]
+}
