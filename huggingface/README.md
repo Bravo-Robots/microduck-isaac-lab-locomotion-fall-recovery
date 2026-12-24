@@ -1,5 +1,6 @@
 ---
 language: en
+license: apache-2.0
 tags:
 - robotics
 - reinforcement-learning
@@ -40,3 +41,9 @@ The two tanh hidden layers have 64 and 32 units. Add outputs in order to gait pa
 PPO learns from simulated landings. An archived mix of successful and failed outcomes initializes the value baseline. The exported actor matched the original CPU outputs exactly on 1,535 recorded touchdown states. One of the 1,536 benchmark episodes lacked a recorded touchdown.
 
 The **full round 5 system**, including the frozen stand-up controller and side-specific gait parameters, passed 659 of 1,536 seven-second trials on seed 6025. Side 2 at −15° passed 24 of 384. Zero trials met the strict slip limit. These counts do not measure the isolated actor. The model assumes a known incline. No hardware deployment or independent simulator transfer is validated.
+
+## Source and license
+
+[Personal GitHub](https://github.com/david2526IA/microduck-isaac-lab-locomotion-fall-recovery) · [Bravo Robots](https://github.com/Bravo-Robots/microduck-isaac-lab-locomotion-fall-recovery)
+
+The original model export and inference example are released under Apache 2.0. Simulator assets and third-party gait policies are excluded.

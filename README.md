@@ -1,6 +1,6 @@
 # MicroDuck in Isaac Lab · Bipedal locomotion and fall recovery on 15° slopes
 
-[Español](README.es.md) · [Watch all four trials](evidence/snapshot/replay.mp4) · [Inspect the results](evidence/snapshot/reliability.json) · [Model card](huggingface/README.md)
+[Hugging Face](https://huggingface.co/BravoRobots/microduck-isaac-lab-locomotion-fall-recovery) · [Español](README.es.md) · [Watch all four trials](evidence/snapshot/replay.mp4) · [Inspect the results](evidence/snapshot/reliability.json) · [Model card](huggingface/README.md)
 
 Can a small biped roll off either side, transfer its weight onto its feet and walk across a slope? This repository tests that sequence in NVIDIA Isaac Lab with a free base, PhysX contacts and a learned landing controller.
 
@@ -72,6 +72,10 @@ Use a fresh output directory for each experiment. The [population search](lab/po
 3. [Four profiles](lab/curriculum.py) specialize the transfer and stride for each starting side and slope sign. Physics runs at 200 Hz and control at 50 Hz.
 
 The [RTX gym demonstration](evidence/free-highlights.mp4) uses a separate navigation controller. The archived [training notes](docs/POPULATION.md) and [RTX setup](docs/RTX.md) are in Spanish. Historical clips may show earlier assisted controllers.
+
+## Project mirrors
+
+[Personal GitHub](https://github.com/david2526IA/microduck-isaac-lab-locomotion-fall-recovery) · [Bravo Robots](https://github.com/Bravo-Robots/microduck-isaac-lab-locomotion-fall-recovery)
 
 ## Reuse and attribution
 

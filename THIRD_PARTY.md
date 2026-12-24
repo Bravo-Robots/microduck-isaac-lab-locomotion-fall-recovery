@@ -1,6 +1,6 @@
 # Sources, licences and provenance
 
-World model code and adapted control module: Apache-2.0.
+Project code and original model exports use Apache 2.0. This repository includes separately licensed assets.
 
 - Robot MJCF and STL meshes: [Pollen MicroDuck RL](https://github.com/pollen-robotics/microduck_rl).
   Meshes retain [CC BY-NC-SA 4.0](third_party/robot/LICENSE-MODELS.md); the robot code's
@@ -17,7 +17,13 @@ World model code and adapted control module: Apache-2.0.
   pinned commit in `pyproject.toml` and `uv.lock`.
 - [MuJoCo](https://github.com/google-deepmind/mujoco) supplies rigid-body simulation.
 
-The predictor ranks commands. The gait is unchanged. Model files retain their original terms.
+## Distribution scope
+
+The three ONNX files match the [Bravo Robots release at 5f087e4](https://github.com/Bravo-Robots/microduck-indoor-object-search-rl/tree/5f087e452b970c6405a3d61f7badb0ac450f2d1a/third_party/policies) byte for byte. The official Pollen model card lists Apache 2.0. The bundled velstand checkpoint differs from the current Hub revision. The workshop checkpoint retains its provenance in [the policy notice](third_party/policies/NOTICE.md). No independent license is asserted for workshop weights.
+
+Copyright Pollen Robotics for the robot meshes. The STL files are distributed unchanged with [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) attribution. The project renders the robot in new simulated environments with overlays. The project GIFs, videos and screenshots depicting those meshes are shared under the same noncommercial, share-alike terms, subject to the rights of their respective contributors. This repository does not grant blanket commercial rights to its assets.
+
+The Hugging Face model package excludes the robot meshes, third-party ONNX files and rendered media.
 
 ## PhysX pedestrians
 
