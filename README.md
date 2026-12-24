@@ -1,156 +1,82 @@
-# MicroDuck en Isaac Lab · Aprendizaje de marcha bípeda y recuperación de caídas en rampas de 15°
+# MicroDuck in Isaac Lab · Bipedal locomotion and fall recovery on 15° slopes
 
-MicroDuck parte tumbado sobre uno de sus costados. Debe levantarse con la base libre, transferir el peso entre los pies y avanzar a través de una pendiente transversal. Isaac Lab mide la carga de cada pie con PhysX a 200 Hz. El controlador actúa a 50 Hz.
+[Español](README.es.md) · [Watch all four trials](evidence/snapshot/replay.mp4) · [Inspect the results](evidence/snapshot/reliability.json) · [Model card](huggingface/README.md)
 
-[![Recuperación lateral de MicroDuck](evidence/snapshot/preview.jpg)](evidence/snapshot/replay.mp4)
+Can a small biped roll off either side, transfer its weight onto its feet and walk across a slope? This repository tests that sequence in NVIDIA Isaac Lab with a free base, PhysX contacts and a learned landing controller.
 
-[Vídeo de cuatro casos seleccionados](evidence/snapshot/replay.mp4) · [Métricas por condición](evidence/snapshot/reliability.json) · [Resultados de cada caída](evidence/snapshot/eval.json) · [Perfiles evaluados](models/population/round-5.json)
+[![MicroDuck rises from side 2 and walks across a negative 15-degree slope. The overlay shows phase, foot load and slip.](docs/media/demo.gif)](evidence/snapshot/replay.mp4)
 
-## Evaluación independiente de la ronda 5
+**Selected success · side 2, −15°, trial 295.** Only 24 of 384 attempts passed in this condition. The video replays recorded PhysX transforms using MuJoCo meshes and cameras. It does not test the policy under MuJoCo dynamics.
 
-Semilla 6025, 384 caídas por condición, siete segundos por intento. Se registraron 923 episodios con al menos tres segundos de estabilidad. De ellos, 659 superaron la prueba de marcha (42,9 % del total). Los vídeos reproducen poses de PhysX con las mallas y cámara de MuJoCo. La física de esta prueba corresponde a Isaac.
+## What worked
 
-| Costado y pendiente | Estables | Marcha válida | Válidas sin arrastre prolongado |
-|---|---:|---:|---:|
-| 1, +15° | 264 | 217 | 78 |
-| 1, −15° | 327 | 261 | 117 |
-| 2, +15° | 178 | 157 | 0 |
-| 2, −15° | 154 | 24 | 15 |
+The frozen [round 5 controller](models/population/round-5.json) completed **659 of 1,536 trials (42.9%)** on seed 6025. No trial stayed below the strict slip limit throughout the measured interval. The largest failure mode is the transition from standing to walking after a side 2 fall on a negative slope.
 
-La prueba exige más de 6 cm de avance en tres segundos, tres alternancias de pie, velocidad media de deslizamiento en carga inferior a 3 cm/s y equilibrio hasta el final. El arrastre prolongado exige cinco muestras consecutivas por encima de ese umbral en el mismo pie. **Ningún ensayo superó el criterio estricto de cero picos.** El robot conoce el ángulo de la rampa. El ascenso frontal y la transferencia a hardware quedan sin validar.
+| Starting side | Cross slope | Stable ≥3 s | Walk passed | Pass rate | Passed without sustained slip |
+|---|---:|---:|---:|---:|---:|
+| 1 | +15° | 264 | 217 | 56.5% | 78 |
+| 1 | −15° | 327 | 261 | 68.0% | 117 |
+| 2 | +15° | 178 | 157 | 40.9% | 0 |
+| 2 | −15° | 154 | 24 | 6.3% | 15 |
+| **Total** | **384 per condition** | **923** | **659** | **42.9%** | **210** |
 
-## Reproducir y entrenar
+Each seven-second trial starts with a lateral fall and randomized roll. The robot travels **across** the slope. The controller knows the incline. The test does not establish uphill climbing, recovery from arbitrary poses or hardware safety.
 
-Linux, GPU NVIDIA y un entorno Isaac Lab con Isaac Sim 5.1 y Python 3.11. El lanzador busca el intérprete en `~/env_isaaclab/bin/python`. Se puede configurar mediante `ISAAC_PYTHON`. El entorno auxiliar de Python 3.12 incluye la preparación del robot y la reproducción de resultados. La carpeta contiene todos los recursos locales necesarios.
+- **Walk pass** requires more than 6 cm of forward progress in the first stable three seconds, at least three foot alternations, mean loaded slip below 3 cm/s and upright posture through the end.
+- **Sustained slip** means five consecutive 50 Hz samples above 3 cm/s on the same loaded foot. The strict check rejects even one such sample. Foot speed is estimated at the lowest corner of each sole collider.
+- **Foot alternation** requires two consecutive samples with the swing foot more than 2 mm clear and the opposite foot carrying over 0.15 N.
+
+[Scoring code](lab/report.py) · [Per-trial results](evidence/snapshot/eval.json) · [Raw traces](evidence/snapshot/eval.npz) · [Foot diagnostics](evidence/snapshot/support.json)
+
+## Reproduce the benchmark
+
+### 1. Audit the saved data without Isaac Sim
+
+Use Linux, Python 3.12, Git and uv. Run these commands from the repository root. The test suite also needs OpenGL/EGL and the DejaVu fonts for rendering.
 
 ```bash
 unset PYTHONPATH
 uv sync --frozen
-.venv/bin/python -m unittest discover -s tests -q
 .venv/bin/python -m lab.reliability evidence/snapshot
-./evaluate.sh
+.venv/bin/python -m unittest discover -s tests -q
 ```
 
-En VS Code, Ctrl+Mayús+B evalúa la ronda 5. Cada ejecución crea una carpeta nueva en `build`. Para entrenar desde la ronda 5 con más caídas del segundo costado a −15°, ejecuta `./population.sh build/experiment-01 6100 models/population/round-5.json clean` con un directorio nuevo. La [guía de entrenamiento](docs/POPULATION.md) explica la selección, PPO y el criterio de parada. El [visor RTX](docs/RTX.md) es una demostración separada con su propio controlador.
+The audit recomputes scores from the recorded states. It does not launch a new simulation.
 
-[Licencia del código](LICENSE) · [Procedencia y condiciones de modelos y recursos](THIRD_PARTY.md)
+### 2. Run fresh PhysX trials
 
-## Continuar el entrenamiento
+Use an NVIDIA GPU and a separate Isaac Lab environment. The recorded setup used Isaac Sim 5.1, Python 3.11 and an RTX 4090 Laptop GPU. Set `ISAAC_PYTHON` to the Python executable in that environment if it differs from the default below.
 
-La [selección de la ronda 6](models/population/round-6.json) se incorporó después de evaluar la ronda 5. En una instalación nueva, `.venv/bin/python -m lab.continuous` toma esos pesos como punto de partida y escribe exclusivamente en `build/continuous` de esta copia. Este proceso consume GPU hasta cumplir el criterio de parada o interrumpirse. Consulta el avance con `.venv/bin/python -m lab.progress`. Para evitar competir por memoria de GPU, ejecuta una sola campaña por equipo.
+```bash
+export ISAAC_PYTHON="$HOME/env_isaaclab/bin/python"
+ENVS=24 ./evaluate.sh
+ENVS=1536 SEED=6025 ./evaluate.sh
+```
 
-## Historial de experimentos
+Each run writes a new directory under `build/`. The small run checks installation. Only the full run matches the published sample size. GPU simulation can vary between runs. VS Code's default build task runs the full evaluation.
 
-Las secciones siguientes documentan campañas previas con otras semillas y controladores.
+### 3. Train a new candidate
 
-## Entrenamiento continuo a 15°
+```bash
+./population.sh build/experiment-01 6100 models/population/round-5.json clean
+```
 
-[Resultados y reproducción](docs/POPULATION.md) · [Vídeo de éxitos seleccionados](evidence/population/replay.mp4) · [Auditoría de arrastre](evidence/population/reliability.json)
+Use a fresh output directory for each experiment. The [population search](lab/population.py) gives side 2 at −15° three times the training replicas while keeping evaluation balanced. The [continuous trainer](lab/continuous.py) starts from [round 6](models/population/round-6.json) on a fresh checkout. It runs until interrupted or until two consecutive checks meet the statistical stopping criterion. Round 6 is a continuation checkpoint, separate from the table above.
 
-Con la semilla 4203, los nuevos perfiles superaron 422 de 1.536 pruebas frente a 365 del control. En el costado 2 a −15° pasaron de 1 a 13 de 384. Ninguna marcha cumplió el criterio estricto de deslizamiento. La recuperación sigue en desarrollo.
+[Development rounds 7–10](docs/TRAINING.md) include subsequent candidate comparisons and selected profiles. These checkpoints are provided for analysis and do not replace the frozen benchmark.
 
-![Ensayo emparejado](evidence/population/comparison.png)
+## How the controller works
 
-## Recuperación en ambos costados a 15°
+1. A frozen ONNX policy commands the stand-up maneuver. The base is free after reset.
+2. The [PPO landing actor](lab/landing_ppo.py) maps a 47-value touchdown state to ten bounded corrections. The [plantar clock](lab/contact.py) adjusts gait phase from the two foot loads.
+3. [Four profiles](lab/curriculum.py) specialize the transfer and stride for each starting side and slope sign. Physics runs at 200 Hz and control at 50 Hz.
 
-[Vídeo de las cuatro combinaciones](evidence/stance/settled/replay.mp4) · [Entrenamiento y límites](docs/STANCE.md) · [Pesos](models/stance/settled.json) · [Resultados por episodio](evidence/stance/settled/eval.json)
+The [RTX gym demonstration](evidence/free-highlights.mp4) uses a separate navigation controller. The archived [training notes](docs/POPULATION.md) and [RTX setup](docs/RTX.md) are in Spanish. Historical clips may show earlier assisted controllers.
 
-En la semilla 7609, 367 de 1.536 episodios superaron la prueba completa. El vídeo muestra un éxito seleccionado por grupo. La recuperación sigue siendo experimental y persisten picos de deslizamiento.
+## Reuse and attribution
 
-![Comparación por costado](evidence/stance/settled/comparison.png)
+The [Apache 2.0 license](LICENSE) covers project code. Robot meshes carry CC BY-NC-SA 4.0 terms. Third-party policies, textures and character assets have separate provenance. Read [THIRD_PARTY.md](THIRD_PARTY.md) before redistribution. This is a simulation research project.
 
-## Corrección continua a 50 Hz en Isaac Lab
+## Model export and contributions
 
-[Vídeo con telemetría](evidence/step50/refined/paired/replay.mp4) · [Comparativa y reproducción](docs/STEP50.md) · [Pesos experimentales](models/step50/refined/step.pt)
-
-La corrección continua no mejoró de forma consistente la marcha desde ambos costados. El visor conserva su controlador anterior.
-
-## PPO residual desde ambos costados a 15°
-
-[Vídeo de los dos éxitos](evidence/landing/replay.mp4) · [Resultados y límites](docs/LANDING_PPO.md) · [Política](models/landing/landing.pt)
-
-La prueba principal registró 2 éxitos en 512 caídas, uno por costado. La recuperación sigue siendo experimental y persisten picos de deslizamiento.
-
-## Transición con sensores plantares en Isaac Lab
-
-[Vídeo](evidence/contact/replay.mp4) · [Método y resultados](docs/PLANTAR_TRANSITION.md) · [Pesos](models/contact/contact.json)
-
-Primer éxito completo tras una caída en pendiente transversal de 15°. El controlador sigue siendo experimental, con 1/256 éxitos laterales en el conjunto mixto.
-
-## Currículo de locomoción a 15°
-
-[Resultados y reproducción](docs/CURRICULUM.md) · [Vídeo](evidence/curriculum/replay.mp4) · [384 ensayos](evidence/curriculum/eval.json)
-
-La marcha aislada superó 137 de 256 ensayos. La secuencia desde caída lateral sigue pendiente con 0 de 256 éxitos.
-
-## Isaac Lab · PPO con sensores plantares
-
-[Entrenamiento y resultados](docs/LAB.md) · [Actor experimental](models/ppo/transfer.pt) · [96 ensayos a 15°](evidence/ppo/transfer.json)
-
-Dos entrenamientos con 256 entornos paralelos mejoraron el equilibrio de salida en una variante. La recuperación lateral con marcha sin arrastre sigue sin validarse.
-
-## Marcha en pendientes y cadencia del visor
-
-[Resultados, límites y reproducción](docs/SLOPE.md) · [Pruebas de tres segundos](evidence/slope-audit-long.json) · [Medición RTX con ventana](evidence/rtx-paced-metrics.json)
-
-En dos caídas transversales a 10° MicroDuck sostuvo la marcha durante tres segundos. A 15° sigue pendiente conseguir apoyo alterno. En el ensayo de 20 segundos el visor presentó 30,30 FPS sin intervalos superiores a 50 ms.
-
-## Ajuste por refuerzo en PhysX y visor SDL
-
-[Demostración RTX sobre suelo plano](evidence/rtx-contact.mp4) · [Resultados y reproducción](docs/CONTACT.md) · [Política residual](models/contact.json) · [22 ensayos](evidence/terrain-adapted.json) · [Rendimiento con ventana](evidence/rtx-display-metrics.json)
-
-## RTX desacoplado y recuperación en condiciones difíciles
-
-[Vídeo del visor](evidence/stream.mp4) · [Pruebas físicas](evidence/stress.json) · [Arquitectura, resultados y límites](docs/STREAM.md)
-
-Ejecuta `DUCK_SEED=73 ./balance.sh --stream --angle 45 --ready` y pulsa Espacio. Usa `./balance.sh --stress` para evaluar pendientes, paredes y dos impactos consecutivos.
-
-## Recuperación multidireccional en PhysX
-
-[Ver maniobra de 7 s](evidence/diagonal-rise.mp4) · [Circuito RTX](evidence/diagonal.mp4) · [Pruebas y visor adaptativo](docs/DIRECTIONS.md)
-
-Ejecuta `DUCK_SEED=73 ./balance.sh --angle 45 --ready` y pulsa Espacio. En suelo plano se recuperaron las 44 caídas observadas en 48 ensayos con 24 direcciones.
-
-## Isaac Sim · Equilibrio y recuperación con RL
-
-[![MicroDuck se levanta y reanuda la navegación](evidence/rise.jpg)](evidence/rise.mp4)
-
-Ejecuta `DUCK_SEED=73 ./balance.sh --push --ready` y pulsa Espacio. Tras un impulso físico, la política preentrenada `alpha_stand` controla la reincorporación. Al recuperar el equilibrio, MicroDuck reinicia el seguimiento RGB-D y vuelve a elegir una trayectoria. Usa `./balance.sh --ready` para navegar sin empujón de prueba.
-
-[Maniobra en 8 segundos](evidence/rise.mp4) · [Recorrido](evidence/balance.mp4) · [Métricas](evidence/balance-metrics.json) · [Cómo funciona y límites](docs/BALANCE.md)
-
-## Isaac Sim · Marcha sin asistencia y balones dinámicos
-
-[![MicroDuck calculando una ruta entre la rampa y un balón](evidence/free-cross.jpg)](evidence/free.mp4)
-
-Con Isaac Sim 5.1 instalado ejecuta `./free.sh --ready`. Pulsa Espacio para iniciar y F para ver la pista. Los 14 motores mueven el robot sin sujeción al mundo. Cada partida genera tres lanzamientos de balón con parámetros aleatorios. El visor muestra las siete trayectorias, la decisión actual y la velocidad observada por la cámara.
-
-[Tres cruces en 12 segundos](evidence/free-highlights.mp4) · [Vídeo a 20 FPS](evidence/free.mp4) · [Guía y límites](docs/FREE.md) · [Semilla 42](evidence/free-metrics.json) · [Semilla 73](evidence/free73-metrics.json)
-
-## Isaac Sim · Circuito de entrenamiento con asistencia
-
-[![MicroDuck en el circuito](evidence/training.jpg)](evidence/training.mp4)
-
-Ejecuta `./physx.sh --ready` con Isaac Sim 5.1. Espacio inicia la marcha y **F** abre la pista a pantalla completa. Tres balones atraviesan el recorrido en sentidos alternos. La cámara RGB-D sigue los cruces mientras MicroDuck elige entre siete trayectorias.
-
-[Vídeo Full HD](evidence/training-hd.mp4) · [Panel RGB-D](evidence/training.mp4) · [Diseño y reproducción](docs/COURT.md) · [Métricas](evidence/training-metrics.json)
-
-## Isaac Sim · MicroDuck entre peatones
-
-Dos deportistas cruzan la pista. MicroDuck observa con la cámara RGB-D de la cabeza, cede el paso y rodea una caja y un balón. En el segundo circuito una deportista se detiene delante del robot. MicroDuck retrocede, espera y vuelve a avanzar.
-
-[![MicroDuck con deportistas en la pista](evidence/athletes/crossing.jpg)](evidence/physx.mp4)
-
-La articulación y los contactos se calculan en PhysX. Una junta externa asiste al tronco y la marcha usa un ciclo calibrado previamente. Con Isaac Sim 5.1 instalado ejecuta `./physx.sh --blocked --ready` y pulsa **Espacio**.
-
-[Vídeo del cruce](evidence/physx.mp4) · [Vídeo del bloqueo](evidence/physx-blocked.mp4) · [Cámara y física](docs/PHYSX.md) · [Métricas](evidence/physx-metrics.json) · [Atletas](evidence/athletes/)
-
-## Isaac Sim RTX · Obstáculos móviles
-
-MicroDuck estima el movimiento de dos postes con una cámara RGB-D en la cabeza. Recalcula siete trayectorias a 5 Hz. Isaac Sim genera los sensores y el gimnasio. MuJoCo ejecuta la marcha ONNX y los contactos. En cuatro escenarios de desarrollo hubo tres llegadas y una parada por tiempo agotado, sin contactos.
-
-[![MicroDuck en el gimnasio RTX](evidence/rtx.jpg)](evidence/rtx.mp4)
-
-Ejecuta `./rtx.sh --ready` con Isaac Sim 5.1 instalado. Pulsa **Espacio** para iniciar.
-
-[Vídeo](evidence/rtx.mp4) · [Instalación, arquitectura y límites](docs/RTX.md) · [Métricas](evidence/rtx-benchmark.json) · [Registro de decisiones](evidence/rtx.json)
+Run `.venv/bin/python huggingface/inference.py` for a standalone CPU example. The [release guide](CONTRIBUTING.md) explains how to verify the Safetensors export, rebuild the GIF and package the model for Hugging Face.

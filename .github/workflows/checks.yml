@@ -1,0 +1,25 @@
+name: Test simulation evidence and model export
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MUJOCO_GL: egl
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: false
+      - run: uv sync --frozen --python 3.12
+      - run: .venv/bin/ruff check .
+      - run: .venv/bin/python -m unittest discover -s tests -q
+      - run: .venv/bin/python -m tools.export_model
+      - run: .venv/bin/python -m tools.package_model
+      - run: .venv/bin/python huggingface/inference.py

@@ -80,34 +80,34 @@ def render(folder):
                 img = Image.fromarray(renderer.render())
                 draw = ImageDraw.Draw(img)
                 t = logs["trace"][i, index]
-                name = f"Costado {row['spawn']}" if row["spawn"] else "Inicio de pie"
-                result = "superado" if row["passed"] else "fallido"
+                name = f"Side {row['spawn']}" if row["spawn"] else "Standing start"
+                result = "pass" if row["passed"] else "fail"
                 draw.rectangle((0, 0, 800, 37), fill="#0b1c2a")
                 draw.text(
                     (14, 8),
-                    f"MicroDuck   /   Isaac Lab    {row['grade']:+.0f}°    •    {name} #{index}    /    Ensayo {result}",
+                    f"MicroDuck   /   Isaac Lab    {row['grade']:+.0f}°    •    {name} #{index}    /    Trial {result}",
                     font=font,
                     fill="#63efd4",
                 )
                 draw.rectangle((0, 406, 800, 448), fill="#0b1c2a")
                 draw.text(
                     (14, 417),
-                    f"{(i + 1) / 50:4.2f} s     Carga I/D   {t[5]:.2f} / {t[6]:.2f} N     Deslizamiento I/D   {100 * t[9]:.1f} / {100 * t[10]:.1f} cm/s",
+                    f"{(i + 1) / 50:4.2f} s     Load L/R   {t[5]:.2f} / {t[6]:.2f} N     Slip L/R   {100 * t[9]:.1f} / {100 * t[10]:.1f} cm/s",
                     font=font,
                     fill="white",
                 )
                 if clock is not None and row["spawn"]:
                     phase, rate, enabled = clock[i, index]
-                    label = "Incorporación"
+                    label = "Stand up"
                     if enabled:
                         label = (
-                            "Transferencia"
+                            "Weight transfer"
                             if phase == 0
-                            else f"Fase {phase % 20 * 5:02.0f}%   /   ritmo ×{rate:.2f}"
+                            else f"Phase {phase % 20 * 5:02.0f}%   /   rate ×{rate:.2f}"
                         )
                     draw.rectangle((0, 369, 800, 405), fill="#102f40")
                     draw.text((14, 375), label, font=font, fill="#63efd4")
-                    for k, name in enumerate(("Izq.", "Der.")):
+                    for k, name in enumerate(("Left", "Right")):
                         x = 325 + 230 * k
                         draw.text((x, 375), name, font=font, fill="white")
                         draw.rectangle((x + 44, 380, x + 204, 392), fill="#28495b")
@@ -121,7 +121,7 @@ def render(folder):
                     draw.rectangle((0, 38, 312, 69), fill="#102f40")
                     draw.text(
                         (12, 43),
-                        f"PPO 50 Hz   ·   Ajuste máx. {peak:.2f}°",
+                        f"PPO 50 Hz   ·   Max correction {peak:.2f}°",
                         font=font,
                         fill="#ffba59",
                     )
