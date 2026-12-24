@@ -1,5 +1,9 @@
 # MicroDuck en Isaac Lab · Aprendizaje de marcha bípeda y recuperación de caídas en rampas de 15°
 
+**Autor** · [Bravo Robots](https://github.com/Bravo-Robots)
+
+**[Ronda 47](docs/ANTICIPATION.md)** · En el costado 2 a −15°, el candidato completó 129 de 384 ensayos de marcha. Solo 20 pasaron sin arrastre prolongado y ninguno superó el criterio estricto. El vídeo y la evaluación de abajo corresponden a la ronda 5.
+
 MicroDuck parte tumbado sobre uno de sus costados. Debe levantarse con la base libre, transferir el peso entre los pies y avanzar a través de una pendiente transversal. Isaac Lab mide la carga de cada pie con PhysX a 200 Hz. El controlador actúa a 50 Hz.
 
 [![Recuperación lateral de MicroDuck](evidence/snapshot/preview.jpg)](evidence/snapshot/replay.mp4)
@@ -37,7 +41,7 @@ En VS Code, Ctrl+Mayús+B evalúa la ronda 5. Cada ejecución crea una carpeta n
 
 ## Continuar el entrenamiento
 
-La [selección de la ronda 6](models/population/round-6.json) se incorporó después de evaluar la ronda 5. En una instalación nueva, `.venv/bin/python -m lab.continuous` toma esos pesos como punto de partida y escribe exclusivamente en `build/continuous` de esta copia. Este proceso consume GPU hasta cumplir el criterio de parada o interrumpirse. Consulta el avance con `.venv/bin/python -m lab.progress`. Para evitar competir por memoria de GPU, ejecuta una sola campaña por equipo.
+La [selección de la ronda 47](evidence/anticipation/round-47.json) se incorporó como punto de partida para la siguiente campaña. En una instalación nueva, `.venv/bin/python -m lab.continuous` toma esos pesos como punto de partida y escribe exclusivamente en `build/continuous` de esta copia. Este proceso consume GPU hasta cumplir el criterio de parada o interrumpirse. Consulta el avance con `.venv/bin/python -m lab.progress`. Para evitar competir por memoria de GPU, ejecuta una sola campaña por equipo.
 
 ## Historial de experimentos
 

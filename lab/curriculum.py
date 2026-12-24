@@ -54,6 +54,9 @@ def train(
     def rollout(stage, w, steps, initial, jitter, save=False):
         tune = w if stance else None
         if stance:
+            from compliance import anticipate, damp
+            from sampling import profiles
+        if stance:
             w = None
         reset(False, initial, jitter)
         if step:
@@ -99,8 +102,13 @@ def train(
                 if stance:
                     mirror = observed == 0
                     if tune is None:
+                        stored = json.loads((root / "stance.json").read_text())[
+                            "weights"
+                        ]
                         tune = T(
-                            json.loads((root / "stance.json").read_text())["weights"]
+                            profiles(stored)
+                            if any(len(row) >= 38 for row in stored)
+                            else stored
                         )[branch]
                 sign = torch.where(mirror, -1.0, 1.0)
                 swap = [9, 10, 11, 12, 13, 5, 6, 7, 8, 0, 1, 2, 3, 4]
@@ -119,6 +127,8 @@ def train(
                 base = params
 
         log = []
+        previous_target = torch.zeros_like(ref)
+        adaptive = stance and tune.shape[1] >= 38
         orientations = []
         frames = []
         for i in range(steps + 1):
@@ -246,7 +256,7 @@ def train(
                                 scale = 1 + blend * (params[:, 16] - 1)
                                 p[:, 10:12] *= torch.where(use, scale, 1.0)[:, None]
                                 p[:, 1] += torch.where(use, blend * params[:, 17], 0.0)
-                            if stance and tune.shape[1] == 30:
+                            if stance and tune.shape[1] >= 30:
                                 # Keep the initial capture intact. Blend to cruise before fatigue.
                                 alpha = ((count.float() - 90) / 40).clamp(0, 1)
                                 alpha = torch.where(
@@ -268,7 +278,18 @@ def train(
                                 if residual
                                 else load
                             )
-                            phase = clock.advance(support, params, ready, count, wait)
+                            clock_params = params
+                            if adaptive:
+                                risk = ((slip.amax(1) - 0.015) / 0.06).clamp(0, 1)
+                                clock_params = params.clone()
+                                clock_params[:, 14] -= tune[:, 33] * risk
+                                p[:, 10:12] *= (1 - tune[:, 34] * risk)[:, None]
+                                p[:, 5] += tune[:, 35] * risk
+                                p[:, 7] += tune[:, 36]
+                                p[:, 8] += tune[:, 37]
+                            phase = clock.advance(
+                                support, clock_params, ready, count, wait
+                            )
                             ticks = torch.where(use, phase, ticks.float())
                             if save:
                                 phases.append(
@@ -320,6 +341,13 @@ def train(
                     v,
                     ready & (observed.bool() & (angle < 0)) if args.hybrid else ready,
                 )
+            if adaptive:
+                if tune.shape[1] == 46:
+                    cmd = anticipate(
+                        cmd, q, normal_body, gyro, gap, count, ready, tune[:, 38:]
+                    )
+                cmd = damp(cmd, previous_target, count, ready, load, slip, tune[:, 30:])
+                previous_target = cmd.clamp(lower, upper)
             count += ready.long()
             art.set_dof_position_targets(
                 cmd.clamp(lower, upper)[:, order].contiguous(), ids

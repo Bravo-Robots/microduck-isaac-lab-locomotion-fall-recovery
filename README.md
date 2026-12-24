@@ -1,5 +1,9 @@
 # MicroDuck in Isaac Lab · Bipedal locomotion and fall recovery on 15° slopes
 
+**Author** · [Bravo Robots](https://github.com/Bravo-Robots)
+
+**[Round 47](docs/ANTICIPATION.md)** · On side 2 at −15°, the candidate passed 129 of 384 walking trials. Only 20 passed without sustained slip and none passed the strict slip test. The video and benchmark below cover the earlier round 5 controller.
+
 [Hugging Face](https://huggingface.co/BravoRobots/microduck-isaac-lab-locomotion-fall-recovery) · [Español](README.es.md) · [Watch all four trials](evidence/snapshot/replay.mp4) · [Inspect the results](evidence/snapshot/reliability.json) · [Model card](huggingface/README.md)
 
 Can a small biped roll off either side, transfer its weight onto its feet and walk across a slope? This repository tests that sequence in NVIDIA Isaac Lab with a free base, PhysX contacts and a learned landing controller.
@@ -61,7 +65,7 @@ Each run writes a new directory under `build/`. The small run checks installatio
 ./population.sh build/experiment-01 6100 models/population/round-5.json clean
 ```
 
-Use a fresh output directory for each experiment. The [population search](lab/population.py) gives side 2 at −15° three times the training replicas while keeping evaluation balanced. The [continuous trainer](lab/continuous.py) starts from [round 6](models/population/round-6.json) on a fresh checkout. It runs until interrupted or until two consecutive checks meet the statistical stopping criterion. Round 6 is a continuation checkpoint, separate from the table above.
+Use a fresh output directory for each experiment. The [population search](lab/population.py) gives side 2 at −15° three times the training replicas while keeping evaluation balanced. The [continuous trainer](lab/continuous.py) starts from [round 47](evidence/anticipation/round-47.json) on a fresh checkout. It runs until interrupted or until two consecutive checks meet the statistical stopping criterion. Round 47 is a continuation checkpoint, separate from the table above.
 
 [Development rounds 7–10](docs/TRAINING.md) include subsequent candidate comparisons and selected profiles. These checkpoints are provided for analysis and do not replace the frozen benchmark.
 

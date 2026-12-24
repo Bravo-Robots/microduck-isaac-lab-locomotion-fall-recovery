@@ -1,0 +1,30 @@
+{
+  "1/+15": {
+    "passed": 305,
+    "total": 384,
+    "median_first_300ms_peak_m_s": 0.3644462823867798,
+    "median_later_peak_m_s": 0.1556454300880432,
+    "strict": 0
+  },
+  "1/-15": {
+    "passed": 333,
+    "total": 384,
+    "median_first_300ms_peak_m_s": 0.9703831672668457,
+    "median_later_peak_m_s": 0.23822885751724243,
+    "strict": 0
+  },
+  "2/+15": {
+    "passed": 237,
+    "total": 384,
+    "median_first_300ms_peak_m_s": 0.2009776085615158,
+    "median_later_peak_m_s": 0.16489844024181366,
+    "strict": 0
+  },
+  "2/-15": {
+    "passed": 129,
+    "total": 384,
+    "median_first_300ms_peak_m_s": 0.9184930324554443,
+    "median_later_peak_m_s": 0.19368994235992432,
+    "strict": 0
+  }
+}
